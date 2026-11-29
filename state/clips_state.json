@@ -9,7 +9,8 @@
     "b2befc4c-b109-45a3-95f8-03a67af75469",
     "cab101a7-a0c4-4c7a-bc08-47bbecc88911",
     "1825c914-c79a-4e2d-ace5-4e063a61266c",
-    "a62c7642-43aa-4d6d-b88b-d687b4e12321"
+    "a62c7642-43aa-4d6d-b88b-d687b4e12321",
+    "60b7a674-6c26-44bf-897a-17759145e82c"
   ],
   "tokyo_girl_history": [
     "Rockstar hid a detail in Trailer 1 nobody clocked / Lucia's ankle monitor is gone by the final shot... / She finished her parole. The story starts after",
@@ -20,7 +21,8 @@
     "You pre-ordered GTA 6 when you still had a curfew / You in 2026 calling in sick for launch day: / Same person. Different tax bracket. Worth it",
     "Lucia explaining the plan for the 4th time / Lucia explaining the plan for the 4th time / Lucia explaining the plan for the 4th time",
     "Driving through Vice City at golden hour / Driving through Vice City at golden hour / Driving through Vice City at golden hour",
-    "Trailer 2 has a detail nobody is talking about: / The cops react different every single wanted star / Rumor: wanted levels actually scale with your meth"
+    "Trailer 2 has a detail nobody is talking about: / The cops react different every single wanted star / Rumor: wanted levels actually scale with your meth",
+    "Me emailing work at 11pm the night before launch / Me emailing work at 11pm the night before launch / Me emailing work at 11pm the night before launch"
   ],
   "scout_seen": {
     "65724060-69de-4dc7-a523-4843b7358871": "2026-11-19",
@@ -77,36 +79,11 @@
     "b72e2f31-eaff-4240-915a-e5f9847a4fe3": "2026-11-28",
     "98afe516-3a9d-405d-a76a-67375d3120a7": "2026-11-28",
     "cdf6dc09-a0ba-4fe8-8c6d-114773714557": "2026-11-28",
-    "3b30ef83-f6ec-4d93-b734-b4f90fb703a4": "2026-11-28"
+    "3b30ef83-f6ec-4d93-b734-b4f90fb703a4": "2026-11-28",
+    "c086ab13-a4d6-496e-aec3-309ec6cd4817": "2026-11-29"
   },
   "candidates": {},
   "pending": {
-    "940fb2": {
-      "token": "S2x-xaXBxGBAbT1g",
-      "campaign": "cartier2real",
-      "file": "cartier2real_a73d6e7d_1.mp4",
-      "run_id": "45015265934",
-      "title": "He quit GTA 6 story mode mid-stream and had a reason #Cartier2Real #Shorts",
-      "description": "He quit GTA 6 story mode mid-stream and had a reason\n\n@Cartier2Real live on Kick: https://kick.com/cartier2real\n\n#Cartier2Real #Kick #streamer #shorts #irlstream #streamclips #kickstreamer",
-      "tags": [
-        "Cartier2Real",
-        "Kick",
-        "streamer",
-        "IRL",
-        "funny"
-      ],
-      "language": "en",
-      "hook": "Done with GTA 6 already",
-      "style": {
-        "hook_text": "sentence",
-        "subtitle_case": "upper",
-        "subtitle_size": "large",
-        "words_per_caption": 3,
-        "framing": "blur_fill"
-      },
-      "length_s": 20,
-      "created": "2026-11-22"
-    },
     "27d871": {
       "token": "apTF0ru1-CJhlzrb",
       "campaign": "cartier2real",
@@ -262,10 +239,36 @@
       },
       "length_s": 20,
       "created": "2026-11-28"
+    },
+    "954ea4": {
+      "token": "AfLPYGkIr8vy-HpJ",
+      "campaign": "cartier2real",
+      "file": "cartier2real_60b7a674_1.mp4",
+      "run_id": "46255799625",
+      "title": "Said it with full confidence then admitted he doesn't watch boxing #Cartier2Real #Shorts",
+      "description": "Said it with full confidence then admitted he doesn't watch boxing\n\n@Cartier2Real live on Kick: https://kick.com/cartier2real\n\n#Cartier2Real #Kick #streamer #shorts #irlstream #streamclips #kickstreamer",
+      "tags": [
+        "Cartier2Real",
+        "Kick",
+        "streamer",
+        "IRL",
+        "funny"
+      ],
+      "language": "en",
+      "hook": "\"I don't even watch boxing\"",
+      "style": {
+        "hook_text": "sentence",
+        "subtitle_case": "upper",
+        "subtitle_size": "large",
+        "words_per_caption": 3,
+        "framing": "blur_fill"
+      },
+      "length_s": 20,
+      "created": "2026-11-29"
     }
   },
   "last_used": {
-    "cartier2real": "2026-11-28"
+    "cartier2real": "2026-11-29"
   },
   "posted": [
     {
@@ -443,6 +446,24 @@
         "Trailer 2",
         "Trailer 2",
         "Clip: Lucia Caminos Video Clip"
+      ]
+    },
+    {
+      "campaign": "tokyo_girl",
+      "date": "2026-11-29",
+      "hook": "Me emailing work at 11pm the night before launch",
+      "title": "The sick day request was drafted before the release date was even confirmed  #GTA6 #GTA6Memes #GTA6Hype #Rockstar #GTA6L",
+      "style": {
+        "hook_text": "none",
+        "subtitle_case": "sentence",
+        "subtitle_size": "large",
+        "words_per_caption": 8,
+        "framing": "blur_fill"
+      },
+      "visuals": [
+        "Launch Trailer",
+        "Clip: Lucia Caminos Video Clip",
+        "An Extended Look (gameplay)"
       ]
     }
   ]
