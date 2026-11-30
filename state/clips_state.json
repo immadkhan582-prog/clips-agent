@@ -10,7 +10,8 @@
     "cab101a7-a0c4-4c7a-bc08-47bbecc88911",
     "1825c914-c79a-4e2d-ace5-4e063a61266c",
     "a62c7642-43aa-4d6d-b88b-d687b4e12321",
-    "60b7a674-6c26-44bf-897a-17759145e82c"
+    "60b7a674-6c26-44bf-897a-17759145e82c",
+    "3514f87a-f14e-40bf-8fa3-538bdca94954"
   ],
   "tokyo_girl_history": [
     "Rockstar hid a detail in Trailer 1 nobody clocked / Lucia's ankle monitor is gone by the final shot... / She finished her parole. The story starts after",
@@ -22,7 +23,8 @@
     "Lucia explaining the plan for the 4th time / Lucia explaining the plan for the 4th time / Lucia explaining the plan for the 4th time",
     "Driving through Vice City at golden hour / Driving through Vice City at golden hour / Driving through Vice City at golden hour",
     "Trailer 2 has a detail nobody is talking about: / The cops react different every single wanted star / Rumor: wanted levels actually scale with your meth",
-    "Me emailing work at 11pm the night before launch / Me emailing work at 11pm the night before launch / Me emailing work at 11pm the night before launch"
+    "Me emailing work at 11pm the night before launch / Me emailing work at 11pm the night before launch / Me emailing work at 11pm the night before launch",
+    "Lucia when Jason questions her plan / Jason immediately backing down and apologizing / and then carrying all the bags anyway"
   ],
   "scout_seen": {
     "65724060-69de-4dc7-a523-4843b7358871": "2026-11-19",
@@ -80,36 +82,43 @@
     "98afe516-3a9d-405d-a76a-67375d3120a7": "2026-11-28",
     "cdf6dc09-a0ba-4fe8-8c6d-114773714557": "2026-11-28",
     "3b30ef83-f6ec-4d93-b734-b4f90fb703a4": "2026-11-28",
-    "c086ab13-a4d6-496e-aec3-309ec6cd4817": "2026-11-29"
+    "c086ab13-a4d6-496e-aec3-309ec6cd4817": "2026-11-29",
+    "3f22768b-de32-4123-98f6-b3a6e548ea77": "2026-11-30",
+    "23d30ca1-adc7-497c-b1c0-403bb80ed1a7": "2026-11-30",
+    "ec9a0d02-4ff0-4d0d-a85f-9b5bcf699388": "2026-11-30",
+    "8bcf5cc0-7876-41c5-9bdf-8d86b4792b4a": "2026-11-30"
   },
-  "candidates": {},
-  "pending": {
-    "27d871": {
-      "token": "apTF0ru1-CJhlzrb",
-      "campaign": "cartier2real",
-      "file": "cartier2real_288eaea3_1.mp4",
-      "run_id": "45164201201",
-      "title": "Cartier had this guy's whole vibe clocked in 5 seconds #Cartier2Real #Shorts",
-      "description": "Cartier had this guy's whole vibe clocked in 5 seconds\n\n@Cartier2Real live on Kick: https://kick.com/cartier2real\n\n#Cartier2Real #Kick #streamer #shorts #irlstream #streamclips #kickstreamer",
-      "tags": [
-        "Cartier2Real",
-        "Kick",
-        "streamer",
-        "IRL",
-        "funny"
-      ],
-      "language": "en",
-      "hook": "He said you sound like a skateboarder",
-      "style": {
-        "hook_text": "sentence",
-        "subtitle_case": "upper",
-        "subtitle_size": "large",
-        "words_per_caption": 3,
-        "framing": "blur_fill"
+  "candidates": {
+    "494670": {
+      "slug": "gta_6_x_foltyn",
+      "config": {
+        "name": "GTA 6 x Foltyn",
+        "enabled": true,
+        "kick_channel": "foltyn",
+        "language": "en",
+        "needs_approval": false,
+        "rules": "Clip Foltyn's GTA 6 gameplay from his Kick stream (kick.com/foltyn). Focus on hype moments: funny reactions, wild gameplay, surprising game details, or big in-game moments. Clips must be 20–55 seconds, vertical (9:16), with bold subtitles. Do NOT include any gambling, adult, or misleading content. Do NOT use clips from YouTube or other platforms — Kick only. Credit Foltyn in the title and description.",
+        "title_suffix": " #GTA6 #Foltyn #Shorts",
+        "description": "Clip from Foltyn's Kick stream: https://kick.com/foltyn\n\n#GTA6 #Foltyn #Shorts",
+        "tags": [
+          "GTA6",
+          "Foltyn",
+          "Shorts"
+        ],
+        "content_rewards_id": "ec9a0d02-4ff0-4d0d-a85f-9b5bcf699388",
+        "platforms": [
+          "tiktok",
+          "youtube"
+        ],
+        "rate": 1.5,
+        "youtube_query": "GTA 6 x Foltyn",
+        "notes": "Clip Foltyn Playing GTA 6 "
       },
-      "length_s": 21,
-      "created": "2026-11-23"
-    },
+      "token": "aZ4BXpjxY5Tkyaqg",
+      "created": "2026-11-30"
+    }
+  },
+  "pending": {
     "bc15d2": {
       "token": "Apa9_LjAHa7r6znD",
       "campaign": "cartier2real",
@@ -265,10 +274,36 @@
       },
       "length_s": 20,
       "created": "2026-11-29"
+    },
+    "7701a1": {
+      "token": "Ksd199bw2NHAVpNg",
+      "campaign": "cartier2real",
+      "file": "cartier2real_3514f87a_1.mp4",
+      "run_id": "46409559464",
+      "title": "Chat called him Frank Lucas and he had to remove the coat immediately #Cartier2Real #Shorts",
+      "description": "Chat called him Frank Lucas and he had to remove the coat immediately\n\n@Cartier2Real live on Kick: https://kick.com/cartier2real\n\n#Cartier2Real #Kick #streamer #shorts #irlstream #streamclips #kickstreamer",
+      "tags": [
+        "Cartier2Real",
+        "Kick",
+        "streamer",
+        "IRL",
+        "funny"
+      ],
+      "language": "en",
+      "hook": "Chat said he looks like Frank Lucas",
+      "style": {
+        "hook_text": "sentence",
+        "subtitle_case": "upper",
+        "subtitle_size": "large",
+        "words_per_caption": 3,
+        "framing": "blur_fill"
+      },
+      "length_s": 22,
+      "created": "2026-11-30"
     }
   },
   "last_used": {
-    "cartier2real": "2026-11-29"
+    "cartier2real": "2026-11-30"
   },
   "posted": [
     {
@@ -464,6 +499,24 @@
         "Launch Trailer",
         "Clip: Lucia Caminos Video Clip",
         "An Extended Look (gameplay)"
+      ]
+    },
+    {
+      "campaign": "tokyo_girl",
+      "date": "2026-11-30",
+      "hook": "Lucia when Jason questions her plan",
+      "title": "He had one concern and she ended the whole debate in four seconds. Zero hesitation. \n Tokyo Girl — Passive\n#GTA6 #Jason ",
+      "style": {
+        "hook_text": "none",
+        "subtitle_case": "sentence",
+        "subtitle_size": "large",
+        "words_per_caption": 8,
+        "framing": "blur_fill"
+      },
+      "visuals": [
+        "Clip: Lucia Caminos Video Clip",
+        "Clip: Jason Duval Video Clip",
+        "Launch Trailer"
       ]
     }
   ]
