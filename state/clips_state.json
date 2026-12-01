@@ -24,7 +24,8 @@
     "Driving through Vice City at golden hour / Driving through Vice City at golden hour / Driving through Vice City at golden hour",
     "Trailer 2 has a detail nobody is talking about: / The cops react different every single wanted star / Rumor: wanted levels actually scale with your meth",
     "Me emailing work at 11pm the night before launch / Me emailing work at 11pm the night before launch / Me emailing work at 11pm the night before launch",
-    "Lucia when Jason questions her plan / Jason immediately backing down and apologizing / and then carrying all the bags anyway"
+    "Lucia when Jason questions her plan / Jason immediately backing down and apologizing / and then carrying all the bags anyway",
+    "Lucia doing the silent treatment speedrun / Lucia doing the silent treatment speedrun / Lucia doing the silent treatment speedrun"
   ],
   "scout_seen": {
     "65724060-69de-4dc7-a523-4843b7358871": "2026-11-19",
@@ -86,7 +87,11 @@
     "3f22768b-de32-4123-98f6-b3a6e548ea77": "2026-11-30",
     "23d30ca1-adc7-497c-b1c0-403bb80ed1a7": "2026-11-30",
     "ec9a0d02-4ff0-4d0d-a85f-9b5bcf699388": "2026-11-30",
-    "8bcf5cc0-7876-41c5-9bdf-8d86b4792b4a": "2026-11-30"
+    "8bcf5cc0-7876-41c5-9bdf-8d86b4792b4a": "2026-11-30",
+    "44ebdcd6-04d3-4f66-8026-5b31b390fd6b": "2026-12-01",
+    "73994536-d25c-4577-b351-ddfee2e18586": "2026-12-01",
+    "0e995c79-ed2a-42dc-9fa2-a3046c98cd2e": "2026-12-01",
+    "27181a8d-4df7-4d41-a4ec-1e98ac7efa39": "2026-12-01"
   },
   "candidates": {
     "494670": {
@@ -119,32 +124,6 @@
     }
   },
   "pending": {
-    "bc15d2": {
-      "token": "Apa9_LjAHa7r6znD",
-      "campaign": "cartier2real",
-      "file": "cartier2real_c7d22044_1.mp4",
-      "run_id": "45381997753",
-      "title": "Someone offered him 100 and he said get me a drink instead #Cartier2Real #Shorts",
-      "description": "Someone offered him 100 and he said get me a drink instead\n\n@Cartier2Real live on Kick: https://kick.com/cartier2real\n\n#Cartier2Real #Kick #streamer #shorts #irlstream #streamclips #kickstreamer",
-      "tags": [
-        "Cartier2Real",
-        "Kick",
-        "streamer",
-        "IRL",
-        "funny"
-      ],
-      "language": "en",
-      "hook": "He turned down 100 dollars for a drink",
-      "style": {
-        "hook_text": "sentence",
-        "subtitle_case": "upper",
-        "subtitle_size": "large",
-        "words_per_caption": 3,
-        "framing": "blur_fill"
-      },
-      "length_s": 23,
-      "created": "2026-11-24"
-    },
     "2eac8e": {
       "token": "s5rnrzKbALsgI9iV",
       "campaign": "cartier2real",
@@ -517,6 +496,24 @@
         "Clip: Lucia Caminos Video Clip",
         "Clip: Jason Duval Video Clip",
         "Launch Trailer"
+      ]
+    },
+    {
+      "campaign": "tokyo_girl",
+      "date": "2026-12-01",
+      "hook": "Lucia doing the silent treatment speedrun",
+      "title": "Jason drove her through every Vice City sunset and she still hasn't said a word \n\n#GTA6 #GTA6Lucia #GTA6Jason #ViceCity ",
+      "style": {
+        "hook_text": "none",
+        "subtitle_case": "sentence",
+        "subtitle_size": "large",
+        "words_per_caption": 8,
+        "framing": "blur_fill"
+      },
+      "visuals": [
+        "Clip: Lucia Caminos Video Clip",
+        "Launch Trailer",
+        "Trailer 2"
       ]
     }
   ]

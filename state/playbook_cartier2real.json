@@ -1,23 +1,23 @@
 {
-  "updated": "2026-11-28",
-  "summary": "The 200K cameraman clip (6,810 views) remains 5-10x ahead of everything else and its formula is now fully confirmed: a specific surprising number or quotable phrase locked into a colored top-bar text banner in the first frame, the spoken punchline echoed as 2-3 word ALL-CAPS subtitles, blur-fill framing, and total runtime under 25 seconds. The 1,150-1,440 view cluster all share one of three angles — an absurd celebrity/cultural hot take Cartier defends with a straight face, a physical or social moment with a stranger, or a self-aware fumble Cartier catches mid-sentence. Titles that open with a concrete detail (a number, a quoted phrase, a named situation) consistently beat vague titles by 3-5x. Our one own post at 65 views confirmed the visual style is right but the moment had no number, n",
+  "updated": "2026-12-01",
+  "summary": "The 200K cameraman clip (6,811 views) is still 4-5x ahead of every other clip in the campaign and continues to define the winning formula: a specific number or quotable phrase lands in the first 2 seconds as a colored top-bar banner, the spoken punchline is echoed in 2-3 word ALL-CAPS subtitles, blur-fill framing keeps faces prominent, and total runtime stays under 25 seconds. The 1,200-1,500 view cluster all share at least one of three angles — confident absurd hot take defended with a straight face, an unscripted stranger interaction, or a self-aware mid-sentence fumble. Titles that open with a concrete detail (a number, a quoted phrase, a named situation) consistently outperform vague titles by 3-5x. Our single own post (65 views) confirmed the visual style is correct but the moment lac",
   "moments_to_pick": [
-    "Cartier says a specific number out loud — a salary, price, count, year, or stat — that will stun a first-time viewer with zero prior context",
-    "Cartier delivers a confident, slightly absurd hot take about a celebrity, a show, food, a job or a game and defends it with a straight face for at least 5 seconds",
+    "Cartier says a specific number out loud — a salary, price, count, year, or stat — that stuns a first-time viewer with zero prior context",
+    "Cartier delivers a confident, slightly absurd hot take about a celebrity, a show, food, a job, or a game and defends it with a straight face for at least 5 seconds",
     "An unscripted exchange with a stranger turns physical or competitive — a skill demo, a challenge accepted, a compliment that backfires",
-    "Cartier catches himself mid-rant or mid-claim and self-corrects with visible embarrassment — the self-aware fumble is the whole clip",
+    "Cartier catches himself mid-rant or mid-claim and self-corrects with visible embarrassment — the self-aware fumble is the entire clip",
     "Chat says something that triggers a full-second Cartier silence followed by audible laughter — the delayed reaction IS the punchline",
     "A social moment where someone in the stream says something unexpectedly bold and Cartier's face does the work before he speaks"
   ],
   "hook_examples": [
-    "Bro said this job pays 6 figures no hesitation",
-    "He clocked the wrong game mid-rant and kept going 💀",
-    "Stranger pulled up and actually made him try it",
-    "Said this about Gordon Ramsay with zero remorse 😂",
-    "Chat hit him with one word and he went quiet fr",
-    "Dude waited years for this then said he's not playing it yet"
+    "He said that job clears 6 figures easy 👀",
+    "Caught himself mid-rant and had to start over 💀",
+    "Stranger walked up and he actually had to try it",
+    "Said this about the whole industry with zero regret",
+    "Chat sent one word and he went completely silent",
+    "Waited years for it then said he's skipping the whole thing"
   ],
-  "title_formula": "Open with the specific surprising detail — a number, a direct quote fragment, or a named situation — in plain English. Follow with the reaction or consequence in 3-6 words. Close with one emoji. Never start the title with 'Cartier2Real' as the first word — lead with the detail. Never use currency sy",
+  "title_formula": "Open with the specific surprising detail — a number, a direct quote fragment, or a named situation — in plain English. Follow with Cartier's reaction or the consequence in 3-6 words. Close with one emoji that fits the tone. Never start the title with 'Cartier2Real' as the first word — lead with the ",
   "caption_formula": "Line 1: One punchy reaction sentence that rewords the hook from the audience's point of view — do not copy the title word for word. Line 2: One sentence teasing what Cartier said or did next without fully spoiling the payoff. Line 3: 'Catch Cartier live on Kick: kick.com/cartier2real' with @cartier2",
   "hashtags": [
     "#cartier2real",
@@ -35,17 +35,17 @@
     "hook_text": "sentence",
     "subtitle_case": "upper",
     "subtitle_size": "large",
-    "words_per_caption": 3,
+    "words_per_caption": 2,
     "framing": "blur_fill"
   },
   "avoid": [
     "Any establishing shot, slow pan, or silent lead-in — cut directly to the moment or the spoken word on frame one, no exceptions",
-    "Clips over 25 seconds unless a physical or social arc is genuinely impossible to understand without the build — absolute hard cap 35s per campaign rules",
-    "Vague titles with no concrete detail: 'Cartier reacts to something wild' names nothing — always lead with the specific thing",
-    "Currency symbols anywhere in titles, captions, or on-screen text — spell out numbers in words or use 'K' notation only",
-    "Moments where Cartier or anyone in the stream looks genuinely bad, embarrassed against their will, or disrespected — only pick moments where he's in on the joke or clearly winning",
+    "Clips over 25 seconds unless a physical or social arc is genuinely impossible to understand without the build — absolute hard cap 45s per campaign rules",
+    "Vague titles with no concrete detail — 'Cartier reacts to something wild' names nothing, always lead with the specific thing",
+    "Currency symbols anywhere in titles, captions, or on-screen text — spell out numbers in words or use K notation only",
+    "Moments where Cartier or anyone in the stream looks genuinely bad, embarrassed against their will, or disrespected — only pick moments where he is in on the joke or clearly winning",
     "Repeating the same emoji in both the title and the top-bar hook banner — vary them so the two lines feel distinct"
   ],
-  "experiment": "On one clip this cycle, test 2 words per caption instead of 3 — single-breath chunks like 'NO CAP' / 'TWO HUNDRED' / 'EVERY YEAR' force the eye to snap to each beat and may increase watch time on the strongest quotable lines. Keep everything else identical to the control style so the variable is iso",
-  "our_results_note": "One own post at 65 views (2026-11-19). Style was correct — blur-fill, sentence-case hook bar, large upper-case 3-word subtitles. The gap to the 6,810-view benchmark is entirely explained by moment selection: no specific number, no quotable coined line, no stranger interaction. The visual formula is "
+  "experiment": "This cycle, apply the 2-word caption setting (words_per_caption: 2) on the single strongest quotable-number clip — isolate chunks like 'NO CAP' / 'TWO HUNDRED' / 'EVERY YEAR' so each beat hits as its own visual snap. Keep all other style variables identical to control clips posted this same cycle so",
+  "our_results_note": "One own post at 65 views (2026-11-19). Style was correct — blur-fill, sentence-case hook bar, large upper-case subtitles. The view gap versus the 6,811-view benchmark is entirely explained by moment selection: the picked moment had no specific number, no quotable coined phrase, and no stranger inter"
 }

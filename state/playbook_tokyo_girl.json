@@ -1,24 +1,24 @@
 {
-  "updated": "2026-11-28",
-  "summary": "Every clip above 300k in this campaign locks one complete joke as a static text block visible from frame one — the punchline is absorbed in under two seconds, no reading required across cuts. The winning meme structure is a sharply specific, relatable premise (Lucia contradiction, Jason devotion, platform-envy) written in casual internet sentence case with 1-2 trailing emojis and zero lore dependency. Trending Shorts data confirms the broader GTA 6 space rewards emotional contrast and couple-dynamics content at massive scale (Jason & Lucia close-up thumbnails, 'good ending' arcs), but those clips run 49-58s with heavy editing — our 12s silent format must compete by landing the entire emotional hit in the hook text alone. The format ceiling is proven at 787k on Instagram with a single absur",
+  "updated": "2026-12-01",
+  "summary": "Every clip above 500k in this campaign uses one static text block — identical across all three shots — that delivers the complete joke within the first 2 seconds of reading; the visual merely illustrates it. The winning premise formula is a sharply specific Lucia or Jason contradiction written in casual sentence case with 1-2 trailing emojis, legible to anyone who has seen the trailer once. Rank 1 (2.9M) proves domestic/intimate GTA 6 footage outperforms action footage when the text is the star: a bathroom scene with a niche internet-meme reference ('fake shower method') carried 2.9M views entirely on the strength of the hook phrase. Trending Shorts confirm the broader GTA 6 audience is emotionally primed for Jason & Lucia couple dynamics and 13-year-wait nostalgia at massive scale, but th",
   "moments_to_pick": [
-    "Lucia doing something wholesome, domestic, or innocent that directly contradicts her criminal record — the contradiction IS the joke, requires zero lore",
-    "Jason visibly suffering, waiting, or sacrificing comfort entirely for Lucia's benefit — framed as helpless devotion, one sentence, no explanation needed",
-    "Jason & Lucia couple dynamic where Lucia is clearly in charge and Jason is lovesick and compliant — played for warmth and absurdity simultaneously",
-    "Platform-envy pain: PC players watching GTA 6 run on PS5 at launch — Vice City footage as backdrop, the suffering is the universal hook",
-    "Fan-loyalty sacrifice: someone doing an absurdly specific thing to prepare for Lucia's release or GTA 6's launch — the specificity makes it viral (see rank 3: '5am, drill, house ready')",
-    "Vice City skyline or trailer-iconic location used as backdrop for a one-sentence '13-year wait' or generational grief confession — legible to anyone who has heard of GTA"
+    "Lucia in a domestic or private setting (bathroom, bedroom, kitchen) doing something that contradicts her criminal identity — the visual irony amplifies a real-world relationship meme transplanted onto",
+    "Jason visibly failing, crashing, or causing accidental chaos near Lucia — framed as loving incompetence, one sentence, the gap between his effort and his result is the entire joke",
+    "Lucia asserting control or walking away while Jason stands helplessly in frame — couple-dynamic power imbalance played for warm absurdity, no lore required",
+    "A Vice City environment or trailer-iconic location used as backdrop for a one-sentence '13-year wait' generational confession — legible to anyone who has heard of GTA regardless of game knowledge",
+    "Jason doing something absurdly specific to prepare for or protect Lucia — the more concrete the action described in text, the stronger the specificity spike (e.g. a named real-world tactic, a dollar a",
+    "GTA 6 physics or detail moment (NPC reaction, water, destruction) used as backdrop for a relatable real-world comparison — bridges GTA fans and general audience simultaneously"
   ],
   "hook_examples": [
-    "Lucia getting out of prison and immediately planning the next heist 😭✌️",
-    "Jason fixing her whole house at 3am while she doesn't even know he exists 😭🔧",
-    "She robbed a gas station and still looks more put together than me on my best da",
-    "PC gamers watching GTA 6 run at 60fps on PS5 right now 😮‍💨🕹️",
-    "Me reorganizing my entire life schedule around a video game release date 😭📅",
-    "Lucia the second she realizes Jason did everything while she was locked up 😭✌️"
+    "Lucia already knows the escape route and Jason doesn't even have shoes on yet 😭✌",
+    "She got out Tuesday. By Friday Jason had a whole plan ready 😭🔧",
+    "Lucia walking out like she never did a day inside 😮‍💨✌️",
+    "Jason watched that prison gate open and completely forgot how to speak 😭",
+    "She said 'just follow my lead' and Jason has never recovered 😭✌️",
+    "Lucia doing the one thing that makes Jason forget every bad decision he ever mad"
   ],
-  "title_formula": "State the meme premise in 7-11 words exactly as someone would type it in a comment — conversational, no forced grammar, no 'When' or 'POV' opener. Drop one emotional emoji immediately after the premise. Close with #GTA6. Example structures: 'Lucia walking out of prison like she owns Vice City 😭 #GTA",
-  "caption_formula": "One sentence (max 18 words) that restates the meme idea in different wording from the on-screen text — never copy it verbatim, adds a small emotional kicker the text didn't. Line break. Then '🎵 Tokyo Girl — Passive' on its own line for mandatory song credit. Line break. Then hashtags. Example: 'She ",
+  "title_formula": "State the meme premise in 7-11 words exactly as someone would type it in a comment — conversational, lowercase-first-word-only capitalisation, no 'When' or 'POV' opener, no forced grammar. One emotional emoji immediately after the premise. Close with #GTA6. Example structures: 'Lucia walking out of ",
+  "caption_formula": "One sentence (max 18 words) that restates the meme idea in different wording from the on-screen text — never copy the hook verbatim, adds a small emotional kicker the text did not. Line break. Then '🎵 Tokyo Girl — Passive' on its own line (mandatory song credit). Line break. Then hashtags on one lin",
   "hashtags": [
     "#GTA6",
     "#GTAVI",
@@ -39,13 +39,13 @@
     "framing": "blur_fill"
   },
   "avoid": [
-    "Changing the on-screen text between shots — ranks 1, 2, 4 all hold one static block across every beat; this is the dominant proven pattern and must not be broken until the escalating experiment has ru",
-    "ALL CAPS text — every high-performing campaign clip uses sentence case; caps reads aggressive, not relatable, in this meme register",
+    "Changing the on-screen text between shots — ranks 1, 2, and 4 all hold one identical static block across every beat; this is the single most consistent pattern across every top performer and must not ",
+    "ALL CAPS text — every high-performing campaign clip uses sentence case; caps reads aggressive or hype-bro, not the warm-relatable register that drives shares in this meme format",
     "More than 2 emojis inside the on-screen text block — top clips use exactly 1-2 at the tail end only; front-loaded or clustered emojis do not appear in any top performer",
-    "Premises that require deep GTA 6 lore — the top clips are legible to anyone who has seen Lucia's face once; lore-heavy jokes narrow the audience before the hook lands",
-    "Soft setups with no absurdist spike or contradiction — warmth without a sharp contrast consistently underperforms; the joke needs a gap between expectation and reality",
-    "Voiceover, dialogue, music other than Tokyo Girl — campaign rule, zero exceptions"
+    "Premises that require deep GTA 6 lore or plot knowledge — rank 1 (2.9M) worked because 'fake shower method' is a real-world relationship meme; lore-only jokes cut audience size before the hook lands",
+    "Soft setups with no absurdist spike or contradiction — warmth without a sharp gap between expectation and reality consistently underperforms; the joke needs a visible contrast",
+    "Action-heavy footage as the visual — rank 1's highest-performing footage is a bathroom, rank 4's is a dusty outdoor café; intimate and mundane environments let the text breathe and read faster"
   ],
-  "experiment": "This cycle, deploy the 3-beat escalating text structure on exactly one clip: Beat 1 (shot 1, 4s) sets the scenario with no emoji — e.g. 'Lucia the moment she gets out of prison:'; Beat 2 (shot 2, 4s) delivers the absurd twist — e.g. 'Already found Jason, already has a plan 💀'; Beat 3 (shot 3, 4s) la",
-  "our_results_note": "No posts on this account yet — all conclusions drawn from campaign competitor clips (ranks 1-4 studied in detail) and trending Shorts data. The static single-joke format is the only approach with hard performance evidence in this campaign (787k, 355k, 350k, 342k all use it). Trending Shorts confirm "
+  "experiment": "This cycle, on exactly one clip, transplant a named real-world internet meme (e.g. 'the 3am cleaning spiral', 'the silent treatment speedrun', 'the fake-busy walk') directly onto Lucia or Jason by name in the hook text — following the exact pattern of rank 1's 'fake shower method' that produced 2.9M",
+  "our_results_note": "No posts on this account yet — all conclusions drawn from campaign competitor clips studied in detail (ranks 1-4: 2.9M, 796k, 562k, 524k) and trending Shorts data. The static single-joke format is the only approach with hard performance evidence in this campaign. Rank 1's jump from ~796k (rank 2) to"
 }
