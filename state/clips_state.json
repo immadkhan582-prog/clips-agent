@@ -25,7 +25,8 @@
     "Trailer 2 has a detail nobody is talking about: / The cops react different every single wanted star / Rumor: wanted levels actually scale with your meth",
     "Me emailing work at 11pm the night before launch / Me emailing work at 11pm the night before launch / Me emailing work at 11pm the night before launch",
     "Lucia when Jason questions her plan / Jason immediately backing down and apologizing / and then carrying all the bags anyway",
-    "Lucia doing the silent treatment speedrun / Lucia doing the silent treatment speedrun / Lucia doing the silent treatment speedrun"
+    "Lucia doing the silent treatment speedrun / Lucia doing the silent treatment speedrun / Lucia doing the silent treatment speedrun",
+    "Lucia does the 3am cleaning spiral before every jo / Lucia does the 3am cleaning spiral before every jo / Lucia does the 3am cleaning spiral before every jo"
   ],
   "scout_seen": {
     "65724060-69de-4dc7-a523-4843b7358871": "2026-11-19",
@@ -124,32 +125,6 @@
     }
   },
   "pending": {
-    "2eac8e": {
-      "token": "s5rnrzKbALsgI9iV",
-      "campaign": "cartier2real",
-      "file": "cartier2real_b2befc4c_1.mp4",
-      "run_id": "45603121296",
-      "title": "He introduced both of them at the same time and meant it #Cartier2Real #Shorts",
-      "description": "He introduced both of them at the same time and meant it\n\n@Cartier2Real live on Kick: https://kick.com/cartier2real\n\n#Cartier2Real #Kick #streamer #shorts #irlstream #streamclips #kickstreamer",
-      "tags": [
-        "Cartier2Real",
-        "Kick",
-        "streamer",
-        "IRL",
-        "funny"
-      ],
-      "language": "en",
-      "hook": "This is my wife... and my other wife",
-      "style": {
-        "hook_text": "sentence",
-        "subtitle_case": "upper",
-        "subtitle_size": "large",
-        "words_per_caption": 3,
-        "framing": "blur_fill"
-      },
-      "length_s": 22,
-      "created": "2026-11-25"
-    },
     "8eae32": {
       "token": "MGHMf2smn06-gKOJ",
       "campaign": "cartier2real",
@@ -513,6 +488,24 @@
       "visuals": [
         "Clip: Lucia Caminos Video Clip",
         "Launch Trailer",
+        "Trailer 2"
+      ]
+    },
+    {
+      "campaign": "tokyo_girl",
+      "date": "2026-12-02",
+      "hook": "Lucia does the 3am cleaning spiral before every jo",
+      "title": "She's not nervous, she's just tidying up at 3am before a felony  #GTA6 #GTA6Lucia #GTA6Trailer #GTA6Theory #GTA6Jason #G",
+      "style": {
+        "hook_text": "none",
+        "subtitle_case": "sentence",
+        "subtitle_size": "large",
+        "words_per_caption": 8,
+        "framing": "blur_fill"
+      },
+      "visuals": [
+        "Clip: Lucia Caminos Video Clip",
+        "An Extended Look (gameplay)",
         "Trailer 2"
       ]
     }
