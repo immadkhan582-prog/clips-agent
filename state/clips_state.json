@@ -26,7 +26,8 @@
     "Me emailing work at 11pm the night before launch / Me emailing work at 11pm the night before launch / Me emailing work at 11pm the night before launch",
     "Lucia when Jason questions her plan / Jason immediately backing down and apologizing / and then carrying all the bags anyway",
     "Lucia doing the silent treatment speedrun / Lucia doing the silent treatment speedrun / Lucia doing the silent treatment speedrun",
-    "Lucia does the 3am cleaning spiral before every jo / Lucia does the 3am cleaning spiral before every jo / Lucia does the 3am cleaning spiral before every jo"
+    "Lucia does the 3am cleaning spiral before every jo / Lucia does the 3am cleaning spiral before every jo / Lucia does the 3am cleaning spiral before every jo",
+    "Jason calling in sick for launch day like / Jason calling in sick for launch day like / Jason calling in sick for launch day like"
   ],
   "scout_seen": {
     "65724060-69de-4dc7-a523-4843b7358871": "2026-11-19",
@@ -92,7 +93,13 @@
     "44ebdcd6-04d3-4f66-8026-5b31b390fd6b": "2026-12-01",
     "73994536-d25c-4577-b351-ddfee2e18586": "2026-12-01",
     "0e995c79-ed2a-42dc-9fa2-a3046c98cd2e": "2026-12-01",
-    "27181a8d-4df7-4d41-a4ec-1e98ac7efa39": "2026-12-01"
+    "27181a8d-4df7-4d41-a4ec-1e98ac7efa39": "2026-12-01",
+    "cc01471a-0dd5-471d-95b7-90955b037974": "2026-12-03",
+    "cd7530ed-5e39-4d58-b418-75a8206ba4ae": "2026-12-03",
+    "7821f424-598e-434c-9f65-ea753a3dd4eb": "2026-12-03",
+    "a616b884-3d98-45ba-9170-bb3010f32250": "2026-12-03",
+    "1b047abd-7b04-42ba-abe0-fffbe3d5e156": "2026-12-03",
+    "570a4648-547f-4677-9991-c7a2a4084692": "2026-12-03"
   },
   "candidates": {
     "494670": {
@@ -125,32 +132,6 @@
     }
   },
   "pending": {
-    "8eae32": {
-      "token": "MGHMf2smn06-gKOJ",
-      "campaign": "cartier2real",
-      "file": "cartier2real_cab101a7_1.mp4",
-      "run_id": "45808974757",
-      "title": "Stranger said 'you can try' — then this happened #Cartier2Real #Shorts",
-      "description": "Stranger said 'you can try' — then this happened\n\n@Cartier2Real live on Kick: https://kick.com/cartier2real\n\n#Cartier2Real #Kick #streamer #shorts #irlstream #streamclips #kickstreamer",
-      "tags": [
-        "Cartier2Real",
-        "Kick",
-        "streamer",
-        "IRL",
-        "funny"
-      ],
-      "language": "en",
-      "hook": "Bro said you can try on him",
-      "style": {
-        "hook_text": "sentence",
-        "subtitle_case": "upper",
-        "subtitle_size": "large",
-        "words_per_caption": 3,
-        "framing": "blur_fill"
-      },
-      "length_s": 36,
-      "created": "2026-11-26"
-    },
     "79e9ef": {
       "token": "NyAE3psg7wXt6T66",
       "campaign": "cartier2real",
@@ -507,6 +488,24 @@
         "Clip: Lucia Caminos Video Clip",
         "An Extended Look (gameplay)",
         "Trailer 2"
+      ]
+    },
+    {
+      "campaign": "tokyo_girl",
+      "date": "2026-12-03",
+      "hook": "Jason calling in sick for launch day like",
+      "title": "He rehearsed that voicemail for three days and his voice still cracked on the word 'fever' \n\n#GTA6 #GTA6memes #GTA6hype ",
+      "style": {
+        "hook_text": "none",
+        "subtitle_case": "sentence",
+        "subtitle_size": "large",
+        "words_per_caption": 8,
+        "framing": "blur_fill"
+      },
+      "visuals": [
+        "Clip: Jason Duval Video Clip",
+        "An Extended Look (gameplay)",
+        "Launch Trailer"
       ]
     }
   ]
