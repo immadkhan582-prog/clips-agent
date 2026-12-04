@@ -27,27 +27,28 @@
     "Lucia when Jason questions her plan / Jason immediately backing down and apologizing / and then carrying all the bags anyway",
     "Lucia doing the silent treatment speedrun / Lucia doing the silent treatment speedrun / Lucia doing the silent treatment speedrun",
     "Lucia does the 3am cleaning spiral before every jo / Lucia does the 3am cleaning spiral before every jo / Lucia does the 3am cleaning spiral before every jo",
-    "Jason calling in sick for launch day like / Jason calling in sick for launch day like / Jason calling in sick for launch day like"
+    "Jason calling in sick for launch day like / Jason calling in sick for launch day like / Jason calling in sick for launch day like",
+    "Jason made a 6-step getaway route and Lucia alread / Jason made a 6-step getaway route and Lucia alread / Jason made a 6-step getaway route and Lucia alread"
   ],
   "scout_seen": {
     "65724060-69de-4dc7-a523-4843b7358871": "2026-11-19",
     "b8cf722b-8dd2-444b-b3cc-b1a7d23104ba": "2026-11-19",
-    "ab601e43-9404-4375-8e1e-2b49db1aef26": "2026-11-19",
+    "ab601e43-9404-4375-8e1e-2b49db1aef26": "2026-12-04",
     "b5ff48d7-ec63-443a-b767-3a430a6f71f4": "2026-11-19",
-    "188c3e39-7850-4896-94df-e7a5be0cfec3": "2026-11-19",
+    "188c3e39-7850-4896-94df-e7a5be0cfec3": "2026-12-04",
     "200ea21b-be80-4db8-b552-8e32b148604e": "2026-11-19",
-    "c0c37381-e244-4643-98bd-edbff4bc1465": "2026-11-19",
+    "c0c37381-e244-4643-98bd-edbff4bc1465": "2026-12-04",
     "e4a9465f-d415-4e30-bf53-e46014958bc6": "2026-11-19",
-    "86842687-ba2b-4638-a024-995dcf3d25a3": "2026-11-19",
-    "7e5c4c7a-1d93-49bb-8214-ca3a4ba60c62": "2026-11-19",
+    "86842687-ba2b-4638-a024-995dcf3d25a3": "2026-12-04",
+    "7e5c4c7a-1d93-49bb-8214-ca3a4ba60c62": "2026-12-04",
     "7b094e71-4021-4c56-95ad-e1c0c3cd7f1a": "2026-11-19",
     "2eaa14fb-6927-4136-897e-b096e0d907d6": "2026-11-19",
     "c49840ae-ca22-4745-8a42-b675847e0355": "2026-11-19",
     "c7a8e7c2-6989-4361-914f-f9571578a9b9": "2026-11-19",
-    "5f6b6ac5-9878-4ad6-b90f-c2f2a3392e91": "2026-11-19",
-    "60e19a6d-066c-4090-8728-02eb6bd789ef": "2026-11-19",
+    "5f6b6ac5-9878-4ad6-b90f-c2f2a3392e91": "2026-12-04",
+    "60e19a6d-066c-4090-8728-02eb6bd789ef": "2026-12-04",
     "783abdca-1e2f-489e-a8b4-1c802a571872": "2026-11-19",
-    "3d9ef19f-1256-47ca-b630-e33e2c923969": "2026-11-19",
+    "3d9ef19f-1256-47ca-b630-e33e2c923969": "2026-12-04",
     "e815a623-badd-4516-906c-b6cfce227ff9": "2026-11-19",
     "2ade1fa0-ef91-40c6-af02-6ec52d2f5685": "2026-11-19",
     "6fe4c1aa-c8ca-4836-836b-01ab2540b337": "2026-11-19",
@@ -99,7 +100,11 @@
     "7821f424-598e-434c-9f65-ea753a3dd4eb": "2026-12-03",
     "a616b884-3d98-45ba-9170-bb3010f32250": "2026-12-03",
     "1b047abd-7b04-42ba-abe0-fffbe3d5e156": "2026-12-03",
-    "570a4648-547f-4677-9991-c7a2a4084692": "2026-12-03"
+    "570a4648-547f-4677-9991-c7a2a4084692": "2026-12-03",
+    "7bdb9bf1-9f74-4a55-a055-6bece03eadf5": "2026-12-04",
+    "bd77fe6f-c132-42c8-bbf3-a6a1cda7e202": "2026-12-04",
+    "a2730f07-3202-4e24-8b92-9d7a34e29383": "2026-12-04",
+    "7ff163d1-4dc2-4a35-817a-32da1e0bb1ab": "2026-12-04"
   },
   "candidates": {
     "494670": {
@@ -129,35 +134,37 @@
       },
       "token": "aZ4BXpjxY5Tkyaqg",
       "created": "2026-11-30"
+    },
+    "53225b": {
+      "slug": "tjr_kick_clips",
+      "config": {
+        "name": "TJR Kick Clips",
+        "enabled": true,
+        "kick_channel": "tjr",
+        "language": "en",
+        "needs_approval": false,
+        "rules": "Clip TJR's Kick stream VODs (kick.com/tjr) into 20–55 second vertical clips. Focus on hype trading moments, big wins/losses, viral reactions, and entertaining stream highlights. Avoid any misleading financial advice framing — do NOT present clips as investment tips. Add auto-generated subtitles. Keep energy high with snappy cuts. Must credit TJR and link to his Kick. Required hashtags: #TJR #Shorts. Do NOT clip anything that could be construed as guaranteed financial returns.",
+        "title_suffix": " #TJR #Shorts",
+        "description": "Clip from TJR's Kick stream: https://kick.com/tjr\n\n#TJR #Shorts",
+        "tags": [
+          "TJR",
+          "Shorts"
+        ],
+        "content_rewards_id": "a2730f07-3202-4e24-8b92-9d7a34e29383",
+        "platforms": [
+          "instagram",
+          "tiktok",
+          "youtube"
+        ],
+        "rate": 0.65,
+        "youtube_query": "TJR Kick Clips",
+        "notes": "Get paid to clip TJR's content. ➡️\n\nYoutube: https://www.youtube.com/@TJRTrades & https://www.youtube.com/@TRichesTrades\nKick: https://kick.com/tjr\nInstagram: https://www.instagram.com/tjr/?hl=en\nTiktok: https://www.tiktok.com/@tylerjrichez?_r=1&_t=ZP-9BsNXZqNVyo"
+      },
+      "token": "GkEtkx-E91Zy4STH",
+      "created": "2026-12-04"
     }
   },
   "pending": {
-    "79e9ef": {
-      "token": "NyAE3psg7wXt6T66",
-      "campaign": "cartier2real",
-      "file": "cartier2real_1825c914_1.mp4",
-      "run_id": "45988409861",
-      "title": "Told strangers we do poly then had to explain himself #Cartier2Real #Shorts",
-      "description": "Told strangers we do poly then had to explain himself\n\n@Cartier2Real live on Kick: https://kick.com/cartier2real\n\n#Cartier2Real #Kick #streamer #shorts #irlstream #streamclips #kickstreamer",
-      "tags": [
-        "Cartier2Real",
-        "Kick",
-        "streamer",
-        "IRL",
-        "funny"
-      ],
-      "language": "en",
-      "hook": "He said we do poly no limit",
-      "style": {
-        "hook_text": "sentence",
-        "subtitle_case": "upper",
-        "subtitle_size": "large",
-        "words_per_caption": 3,
-        "framing": "blur_fill"
-      },
-      "length_s": 21,
-      "created": "2026-11-27"
-    },
     "67b297": {
       "token": "OJGqAUfvhJPgx03a",
       "campaign": "cartier2real",
@@ -506,6 +513,24 @@
         "Clip: Jason Duval Video Clip",
         "An Extended Look (gameplay)",
         "Launch Trailer"
+      ]
+    },
+    {
+      "campaign": "tokyo_girl",
+      "date": "2026-12-04",
+      "hook": "Jason made a 6-step getaway route and Lucia alread",
+      "title": "She was three blocks away before he finished reading step one. The logistics king lost to her instincts again.\n Tokyo Gi",
+      "style": {
+        "hook_text": "none",
+        "subtitle_case": "sentence",
+        "subtitle_size": "large",
+        "words_per_caption": 8,
+        "framing": "blur_fill"
+      },
+      "visuals": [
+        "Trailer 2",
+        "Clip: Jason Duval Video Clip",
+        "Clip: Lucia Caminos Video Clip"
       ]
     }
   ]
