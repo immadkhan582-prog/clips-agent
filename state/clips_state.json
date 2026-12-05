@@ -28,7 +28,8 @@
     "Lucia doing the silent treatment speedrun / Lucia doing the silent treatment speedrun / Lucia doing the silent treatment speedrun",
     "Lucia does the 3am cleaning spiral before every jo / Lucia does the 3am cleaning spiral before every jo / Lucia does the 3am cleaning spiral before every jo",
     "Jason calling in sick for launch day like / Jason calling in sick for launch day like / Jason calling in sick for launch day like",
-    "Jason made a 6-step getaway route and Lucia alread / Jason made a 6-step getaway route and Lucia alread / Jason made a 6-step getaway route and Lucia alread"
+    "Jason made a 6-step getaway route and Lucia alread / Jason made a 6-step getaway route and Lucia alread / Jason made a 6-step getaway route and Lucia alread",
+    "Jason planned the scenic drive. Lucia already knew / Jason planned the scenic drive. Lucia already knew / Jason planned the scenic drive. Lucia already knew"
   ],
   "scout_seen": {
     "65724060-69de-4dc7-a523-4843b7358871": "2026-11-19",
@@ -104,7 +105,13 @@
     "7bdb9bf1-9f74-4a55-a055-6bece03eadf5": "2026-12-04",
     "bd77fe6f-c132-42c8-bbf3-a6a1cda7e202": "2026-12-04",
     "a2730f07-3202-4e24-8b92-9d7a34e29383": "2026-12-04",
-    "7ff163d1-4dc2-4a35-817a-32da1e0bb1ab": "2026-12-04"
+    "7ff163d1-4dc2-4a35-817a-32da1e0bb1ab": "2026-12-04",
+    "0369b055-aa9a-4ee7-85a5-936c842adb96": "2026-12-05",
+    "0f79433b-d984-4064-9ec0-2bda8c3f22b5": "2026-12-05",
+    "0c325871-d6b5-48e5-a19b-1f8f75a4839c": "2026-12-05",
+    "a39c7043-5912-4ba3-a17a-254bbf4a22dc": "2026-12-05",
+    "bf8a45b2-6881-49e7-aadd-e963fbd675cb": "2026-12-05",
+    "10b9e68d-6004-4730-a741-4b5b37ae0a20": "2026-12-05"
   },
   "candidates": {
     "494670": {
@@ -165,32 +172,6 @@
     }
   },
   "pending": {
-    "67b297": {
-      "token": "OJGqAUfvhJPgx03a",
-      "campaign": "cartier2real",
-      "file": "cartier2real_a62c7642_1.mp4",
-      "run_id": "46138375418",
-      "title": "Walked in with zero prep and said \"wing it, take questions, f*** it\" #Cartier2Real #Shorts",
-      "description": "Walked in with zero prep and said \"wing it, take questions, f*** it\"\n\n@Cartier2Real live on Kick: https://kick.com/cartier2real\n\n#Cartier2Real #Kick #streamer #shorts #irlstream #streamclips #kickstreamer",
-      "tags": [
-        "Cartier2Real",
-        "Kick",
-        "streamer",
-        "IRL",
-        "funny"
-      ],
-      "language": "en",
-      "hook": "He said just WING IT no prep",
-      "style": {
-        "hook_text": "sentence",
-        "subtitle_case": "upper",
-        "subtitle_size": "large",
-        "words_per_caption": 3,
-        "framing": "blur_fill"
-      },
-      "length_s": 20,
-      "created": "2026-11-28"
-    },
     "954ea4": {
       "token": "AfLPYGkIr8vy-HpJ",
       "campaign": "cartier2real",
@@ -520,6 +501,24 @@
       "date": "2026-12-04",
       "hook": "Jason made a 6-step getaway route and Lucia alread",
       "title": "She was three blocks away before he finished reading step one. The logistics king lost to her instincts again.\n Tokyo Gi",
+      "style": {
+        "hook_text": "none",
+        "subtitle_case": "sentence",
+        "subtitle_size": "large",
+        "words_per_caption": 8,
+        "framing": "blur_fill"
+      },
+      "visuals": [
+        "Trailer 2",
+        "Clip: Jason Duval Video Clip",
+        "Clip: Lucia Caminos Video Clip"
+      ]
+    },
+    {
+      "campaign": "tokyo_girl",
+      "date": "2026-12-05",
+      "hook": "Jason planned the scenic drive. Lucia already knew",
+      "title": "She was three exits ahead before he even started the engine \n\n#GTA6 #GTA6edit #JasonAndLucia #ViceCity #GTA6countdown #G",
       "style": {
         "hook_text": "none",
         "subtitle_case": "sentence",
