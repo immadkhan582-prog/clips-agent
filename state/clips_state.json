@@ -29,7 +29,8 @@
     "Lucia does the 3am cleaning spiral before every jo / Lucia does the 3am cleaning spiral before every jo / Lucia does the 3am cleaning spiral before every jo",
     "Jason calling in sick for launch day like / Jason calling in sick for launch day like / Jason calling in sick for launch day like",
     "Jason made a 6-step getaway route and Lucia alread / Jason made a 6-step getaway route and Lucia alread / Jason made a 6-step getaway route and Lucia alread",
-    "Jason planned the scenic drive. Lucia already knew / Jason planned the scenic drive. Lucia already knew / Jason planned the scenic drive. Lucia already knew"
+    "Jason planned the scenic drive. Lucia already knew / Jason planned the scenic drive. Lucia already knew / Jason planned the scenic drive. Lucia already knew",
+    "Trailer 2 theory nobody is saying out loud yet / Trailer 2 theory nobody is saying out loud yet / Trailer 2 theory nobody is saying out loud yet"
   ],
   "scout_seen": {
     "65724060-69de-4dc7-a523-4843b7358871": "2026-11-19",
@@ -111,7 +112,11 @@
     "0c325871-d6b5-48e5-a19b-1f8f75a4839c": "2026-12-05",
     "a39c7043-5912-4ba3-a17a-254bbf4a22dc": "2026-12-05",
     "bf8a45b2-6881-49e7-aadd-e963fbd675cb": "2026-12-05",
-    "10b9e68d-6004-4730-a741-4b5b37ae0a20": "2026-12-05"
+    "10b9e68d-6004-4730-a741-4b5b37ae0a20": "2026-12-05",
+    "aa0b3e29-0080-42c8-9e0d-a1cce1d3a738": "2026-12-06",
+    "da1b48e8-d67c-43ad-8518-93ac6fa936f4": "2026-12-06",
+    "f54dd017-cca5-4bf9-abc3-6b69545f814b": "2026-12-06",
+    "0d341d7d-e390-4807-9149-9b5294dff3e6": "2026-12-06"
   },
   "candidates": {
     "494670": {
@@ -172,32 +177,6 @@
     }
   },
   "pending": {
-    "954ea4": {
-      "token": "AfLPYGkIr8vy-HpJ",
-      "campaign": "cartier2real",
-      "file": "cartier2real_60b7a674_1.mp4",
-      "run_id": "46255799625",
-      "title": "Said it with full confidence then admitted he doesn't watch boxing #Cartier2Real #Shorts",
-      "description": "Said it with full confidence then admitted he doesn't watch boxing\n\n@Cartier2Real live on Kick: https://kick.com/cartier2real\n\n#Cartier2Real #Kick #streamer #shorts #irlstream #streamclips #kickstreamer",
-      "tags": [
-        "Cartier2Real",
-        "Kick",
-        "streamer",
-        "IRL",
-        "funny"
-      ],
-      "language": "en",
-      "hook": "\"I don't even watch boxing\"",
-      "style": {
-        "hook_text": "sentence",
-        "subtitle_case": "upper",
-        "subtitle_size": "large",
-        "words_per_caption": 3,
-        "framing": "blur_fill"
-      },
-      "length_s": 20,
-      "created": "2026-11-29"
-    },
     "7701a1": {
       "token": "Ksd199bw2NHAVpNg",
       "campaign": "cartier2real",
@@ -530,6 +509,24 @@
         "Trailer 2",
         "Clip: Jason Duval Video Clip",
         "Clip: Lucia Caminos Video Clip"
+      ]
+    },
+    {
+      "campaign": "tokyo_girl",
+      "date": "2026-12-06",
+      "hook": "Trailer 2 theory nobody is saying out loud yet",
+      "title": "Lucia and Jason might not always be running together — and that detail in Trailer 2 is doing a lot of quiet work.\n\n#GTA6",
+      "style": {
+        "hook_text": "none",
+        "subtitle_case": "sentence",
+        "subtitle_size": "large",
+        "words_per_caption": 8,
+        "framing": "blur_fill"
+      },
+      "visuals": [
+        "Trailer 2",
+        "Clip: Lucia Caminos Video Clip",
+        "Clip: Jason Duval Video Clip"
       ]
     }
   ]
