@@ -30,7 +30,8 @@
     "Jason calling in sick for launch day like / Jason calling in sick for launch day like / Jason calling in sick for launch day like",
     "Jason made a 6-step getaway route and Lucia alread / Jason made a 6-step getaway route and Lucia alread / Jason made a 6-step getaway route and Lucia alread",
     "Jason planned the scenic drive. Lucia already knew / Jason planned the scenic drive. Lucia already knew / Jason planned the scenic drive. Lucia already knew",
-    "Trailer 2 theory nobody is saying out loud yet / Trailer 2 theory nobody is saying out loud yet / Trailer 2 theory nobody is saying out loud yet"
+    "Trailer 2 theory nobody is saying out loud yet / Trailer 2 theory nobody is saying out loud yet / Trailer 2 theory nobody is saying out loud yet",
+    "You booked launch day off work already? / You booked launch day off work already? / You booked launch day off work already?"
   ],
   "scout_seen": {
     "65724060-69de-4dc7-a523-4843b7358871": "2026-11-19",
@@ -176,34 +177,7 @@
       "created": "2026-12-04"
     }
   },
-  "pending": {
-    "7701a1": {
-      "token": "Ksd199bw2NHAVpNg",
-      "campaign": "cartier2real",
-      "file": "cartier2real_3514f87a_1.mp4",
-      "run_id": "46409559464",
-      "title": "Chat called him Frank Lucas and he had to remove the coat immediately #Cartier2Real #Shorts",
-      "description": "Chat called him Frank Lucas and he had to remove the coat immediately\n\n@Cartier2Real live on Kick: https://kick.com/cartier2real\n\n#Cartier2Real #Kick #streamer #shorts #irlstream #streamclips #kickstreamer",
-      "tags": [
-        "Cartier2Real",
-        "Kick",
-        "streamer",
-        "IRL",
-        "funny"
-      ],
-      "language": "en",
-      "hook": "Chat said he looks like Frank Lucas",
-      "style": {
-        "hook_text": "sentence",
-        "subtitle_case": "upper",
-        "subtitle_size": "large",
-        "words_per_caption": 3,
-        "framing": "blur_fill"
-      },
-      "length_s": 22,
-      "created": "2026-11-30"
-    }
-  },
+  "pending": {},
   "last_used": {
     "cartier2real": "2026-11-30"
   },
@@ -527,6 +501,24 @@
         "Trailer 2",
         "Clip: Lucia Caminos Video Clip",
         "Clip: Jason Duval Video Clip"
+      ]
+    },
+    {
+      "campaign": "tokyo_girl",
+      "date": "2026-12-07",
+      "hook": "You booked launch day off work already?",
+      "title": "Took the day off, told no one, and the game isn't even out yet. \n Tokyo Girl — Passive Band\n#GTA6 #GTA6Memes #LaunchDay ",
+      "style": {
+        "hook_text": "none",
+        "subtitle_case": "sentence",
+        "subtitle_size": "large",
+        "words_per_caption": 8,
+        "framing": "blur_fill"
+      },
+      "visuals": [
+        "Trailer 2",
+        "Clip: Jason Duval Video Clip",
+        "Clip: Lucia Caminos Video Clip"
       ]
     }
   ]
