@@ -32,7 +32,8 @@
     "Jason planned the scenic drive. Lucia already knew / Jason planned the scenic drive. Lucia already knew / Jason planned the scenic drive. Lucia already knew",
     "Trailer 2 theory nobody is saying out loud yet / Trailer 2 theory nobody is saying out loud yet / Trailer 2 theory nobody is saying out loud yet",
     "You booked launch day off work already? / You booked launch day off work already? / You booked launch day off work already?",
-    "She already left. Is he still tying his shoes? / She already left. Is he still tying his shoes? / She already left. Is he still tying his shoes?"
+    "She already left. Is he still tying his shoes? / She already left. Is he still tying his shoes? / She already left. Is he still tying his shoes?",
+    "Jason packed for every road trip except this one / Jason packed for every road trip except this one / Jason packed for every road trip except this one"
   ],
   "scout_seen": {
     "65724060-69de-4dc7-a523-4843b7358871": "2026-11-19",
@@ -127,7 +128,12 @@
     "e5d61c7a-cac2-4b6f-8788-bba763181301": "2026-12-08",
     "c62ae0ca-97b7-4038-9c20-d0016add93cc": "2026-12-08",
     "1ac16fd4-1149-4f53-8960-3c4d693e3221": "2026-12-08",
-    "704c3556-40f0-4e1f-b9f2-b03126082952": "2026-12-08"
+    "704c3556-40f0-4e1f-b9f2-b03126082952": "2026-12-08",
+    "9fda5bc0-df73-41e0-a6e6-b46ca36b4fcc": "2026-12-09",
+    "d6a4a39c-9c71-4d07-9f06-1539d4cd542e": "2026-12-09",
+    "bcd2f999-814a-4056-ae7e-c7c8012fab0b": "2026-12-09",
+    "8be02baf-03f5-4063-a406-ca18ea3da2db": "2026-12-09",
+    "7610267f-aa08-45b4-9975-6acf0faeca1a": "2026-12-09"
   },
   "candidates": {
     "494670": {
@@ -547,6 +553,24 @@
         "Clip: Lucia Caminos Video Clip",
         "Clip: Jason Duval Video Clip",
         "Launch Trailer"
+      ]
+    },
+    {
+      "campaign": "tokyo_girl",
+      "date": "2026-12-09",
+      "hook": "Jason packed for every road trip except this one",
+      "title": "He mapped the whole route and still ended up lost at the beach.\n Tokyo Girl — Passive Band\n#GTA6 #GTA6Lucia #GTA6Jason #",
+      "style": {
+        "hook_text": "none",
+        "subtitle_case": "sentence",
+        "subtitle_size": "large",
+        "words_per_caption": 8,
+        "framing": "blur_fill"
+      },
+      "visuals": [
+        "Trailer 2",
+        "Clip: Jason Duval Video Clip",
+        "Clip: Lucia Caminos Video Clip"
       ]
     }
   ]
