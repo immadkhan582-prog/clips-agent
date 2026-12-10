@@ -1,24 +1,24 @@
 {
-  "updated": "2026-12-07",
-  "summary": "Every clip above 1M views in this campaign uses one static text block — identical across all three shots — that delivers the complete joke within the first 2 seconds. Rank 1 (2.9M) uses a loose, emoji-trailed question in sentence case that any viewer can understand without GTA lore; rank 2 (2M) uses ALL CAPS for a named-character label plus one emoji and wins despite that deviation, suggesting the character name 'LUCIA' or 'JASON' in the hook acts as its own audience filter strong enough to compensate. Rank 3 (1.98M) uses sentence case and an absurdist non-sequitur ('You sir are a fish') that works as a pure meme phrase needing zero context — confirming that specificity and strangeness beat explanation every time. All three top clips hold the text in the upper quarter of the frame so the v",
+  "updated": "2026-12-10",
+  "summary": "Every clip above 1.9M views in this campaign uses a single static text block — identical across all three shots — that delivers the complete joke within the first 2 seconds, requiring zero GTA lore to be funny. The text sits in the upper quarter of the frame in sentence case with 1-2 trailing emojis only. The winning premise structure is either (a) an absurdist non-sequitur applied to a named character ('You sir are a fish'), or (b) a mundane real-world behaviour reframed as a Lucia/Jason dynamic with one visible physical contradiction in the footage. Trending Shorts data confirms that physics-based curiosity hooks ('What Happens If You Crouch in a Pool') and intimate Vice City environments are pulling 20M+ views, reinforcing that slow/incidental visuals with text-as-punchline consistently",
   "moments_to_pick": [
-    "Lucia or Jason caught mid-accidental-physics moment — ragdolling, sliding, clipping through geometry — where the absurdity is visually self-evident and the text reframes it as a named real-world perso",
-    "Lucia visibly ahead, faster, or more composed while Jason is behind, slow, or visibly struggling — couple power-imbalance played as warm observation in a single labelled line",
-    "An intimate or mundane Vice City environment (pool, beach, parked car interior, motel, diner exterior) used as backdrop for a one-sentence real-world relationship confession — the quieter the visual, ",
-    "Jason caught doing something physically overcomplicated or accidental near Lucia — the more granular and named the action in the text (a specific tool, a dollar amount, a step count), the sharper the ",
-    "A trailer-iconic location or lighting moment (golden Vice City hour, neon-lit street, beachfront) where the text transplants a named real-world internet meme or relationship micro-behaviour directly o",
-    "Lucia asserting physicality (fighting, running, pulling someone) while Jason stands watching or reacting — the visual gap between her action and his inaction is the entire joke, text just labels it"
+    "Jason or Lucia caught in an accidental physics moment near water, furniture, or a vehicle — ragdoll, stumble, or slow-motion clip — where the text reframes the action as a named real-world relationshi",
+    "Lucia visibly ahead, faster, or more composed in any mundane Vice City setting (pool deck, diner exterior, parking lot) while Jason is stationary, behind, or visibly confused — the visual gap IS the j",
+    "An intimate Vice City environment used as backdrop for a single-sentence absurdist non-sequitur that needs zero lore — the quieter and more incidental the footage, the harder the text lands",
+    "Jason doing something physically overcomplicated near Lucia — the text names the specific action with granular detail (a tool, a step count, a dollar amount) so the mundane specificity becomes the pun",
+    "A trailer-iconic Vice City lighting moment (golden hour beach, neon street, motel exterior) where the text transplants a recognisable real-world internet meme or couple micro-behaviour directly onto J",
+    "Lucia asserting physicality (running, pulling, climbing) while Jason watches or reacts passively — text labels the gap between her action and his inaction as the entire joke with no further explanatio"
   ],
   "hook_examples": [
-    "Lucia already sorted it and Jason is still loading 😭✌️",
-    "She pulled the whole job and he just held the door 😭",
-    "Jason packed for every scenario except the one that happened 😭🔧",
-    "Lucia didn't even look back and he's still running 😭",
-    "She said nothing and Jason apologised for 40 minutes straight 😭✌️",
-    "Jason made a plan. Lucia ignored it. It worked. 😭"
+    "Lucia clocked that in 2 seconds and Jason is still thinking 😭",
+    "He made a whole plan and she already left without him 😭✌️",
+    "Jason asked her twice. She said nothing. He thanked her. 😭",
+    "She didn't flinch and he nearly fell over saying hello 😭",
+    "Lucia finished the job and Jason is still reading the instructions 😭✌️",
+    "He trained for this exact moment and she handled it first 😭"
   ],
-  "title_formula": "State the meme premise in 7-10 words exactly as someone would type it as a comment — sentence case (first word capitalised only), no 'POV' or 'When' opener. One emotional emoji immediately after the final word. Close with #GTA6. Example: 'Lucia didn't even look back and he's still running 😭 #GTA6'",
-  "caption_formula": "One sentence (max 16 words) that restates the meme in different wording from the on-screen text — never copies the hook verbatim, adds one small emotional detail the text skipped. Hard line break. Then '🎵 Tokyo Girl — Passive Band' on its own line (mandatory song credit). Hard line break. Then hasht",
+  "title_formula": "State the meme premise in 7-10 words exactly as someone would type it as a comment — sentence case (first word capitalised only), no 'POV' or 'When' opener. One emotional emoji immediately after the final word. Close with #GTA6. Example: 'Lucia finished the job and Jason is still reading the instruc",
+  "caption_formula": "One sentence (max 16 words) that restates the meme in different wording from the on-screen text — never copies the hook verbatim, adds one small emotional detail the text omitted. Hard line break. Then '🎵 Tokyo Girl — Passive Band' on its own line (mandatory song credit per campaign rules). Hard lin",
   "hashtags": [
     "#GTA6",
     "#GTAVI",
@@ -39,13 +39,13 @@
     "framing": "blur_fill"
   },
   "avoid": [
-    "Changing the on-screen text between shots — all three top campaign clips hold one identical static block across every beat; swapping text per shot kills the cumulative landing of the joke",
-    "ALL CAPS text as a default — rank 2 wins with it only because 'LUCIA WILDIN' is a character-name label functioning as a meme tag; for any premise that is a full sentence, caps reads aggressive and bre",
-    "More than 2 emojis in the on-screen text block — top clips use exactly 1-2 tail emojis only; front-loaded or clustered emoji patterns do not appear in any top performer",
-    "Premises that require GTA 6 plot knowledge to be funny — rank 3's 'You sir are a fish' works with zero lore; lore-dependent setups cut the casual audience before the hook lands",
-    "Action-heavy footage as the primary visual when the text is the joke — intimate and mundane locations (beach, pool, motel, car interior) let the text breathe; rank 1 and 3 both use slow or incidental ",
-    "Soft setups with no absurdist spike or visible contradiction — warmth without a clear gap between expectation and result consistently underperforms in this campaign; the viewer needs to feel the contr"
+    "Changing the on-screen text between shots — all top campaign clips hold one identical static block across every beat; swapping text per shot kills the cumulative landing of the joke before the third s",
+    "ALL CAPS text for full-sentence hooks — only viable when the hook is a 2-word character-name label (e.g. 'LUCIA WILDIN'); any sentence in caps reads aggressive and breaks the warm absurdist tone that ",
+    "More than 2 emojis in the on-screen text block — top clips use exactly 1-2 trailing emojis only; front-loaded or clustered emoji patterns appear in zero top performers",
+    "Premises that require GTA 6 plot knowledge — 'You sir are a fish' works with zero lore; lore-dependent setups cut the casual scroll audience before the hook can land",
+    "Action-heavy footage as the primary visual when the text is the joke — intimate and incidental locations (pool, bathroom, motel, car interior) let the text breathe; rank 1 and rank 2 both use slow or ",
+    "Soft setups with no absurdist spike or visible contradiction — warmth without a clear gap between expectation and result consistently underperforms; the viewer needs to feel the contrast in under 2 se"
   ],
-  "experiment": "On exactly one clip this cycle, make the hook text a direct question addressed to the viewer in 5-7 words ending with a single emoji and a question mark — mirroring rank 1's 'Has anyone won ts 😭🚗💨' structure — to test whether the question format outperforms the declarative statement format on our ac",
-  "our_results_note": "No posts on this account yet — all conclusions drawn from campaign competitor clips studied in detail (ranks 1-3: 2.9M, 2.0M, 1.98M) and trending Shorts data. The new data point this cycle is rank 2 demonstrating that ALL CAPS can reach 2M when the hook is a 2-word character-name label rather than a"
+  "experiment": "On exactly one clip this cycle, replace the full-sentence hook with a 4-6 word absurdist label applied to Jason only — no verb, just a noun phrase with one emoji, e.g. 'Professional door apologiser 😭' — to test whether a zero-verb label format matches the declarative sentence in watch-through rate o",
+  "our_results_note": "No posts on this account yet — all conclusions drawn from campaign competitor clips studied in detail (ranks 1 and 2: 2.9M and 1.98M views) and trending Shorts data. New signal this cycle: YouTube Shorts pool/physics clips are hitting 20M+ views, confirming that domestic Vice City environments (bath"
 }
