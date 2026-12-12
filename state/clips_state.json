@@ -35,7 +35,8 @@
     "She already left. Is he still tying his shoes? / She already left. Is he still tying his shoes? / She already left. Is he still tying his shoes?",
     "Jason packed for every road trip except this one / Jason packed for every road trip except this one / Jason packed for every road trip except this one",
     "Lucia never looks at Jason first. Not once. / Lucia never looks at Jason first. Not once. / Lucia never looks at Jason first. Not once.",
-    "He took the day off work before the date dropped / He took the day off work before the date dropped / He took the day off work before the date dropped"
+    "He took the day off work before the date dropped / He took the day off work before the date dropped / He took the day off work before the date dropped",
+    "She walked out already and he is still locking up / She walked out already and he is still locking up / She walked out already and he is still locking up"
   ],
   "scout_seen": {
     "65724060-69de-4dc7-a523-4843b7358871": "2026-11-19",
@@ -138,7 +139,10 @@
     "7610267f-aa08-45b4-9975-6acf0faeca1a": "2026-12-09",
     "adf47f35-32b1-4f0b-a858-6f7a32fac039": "2026-12-10",
     "fca02c06-f8ae-411b-90b3-62ef6d2a6c1b": "2026-12-10",
-    "229a8097-20f5-4cb6-9cc9-1441ab073836": "2026-12-11"
+    "229a8097-20f5-4cb6-9cc9-1441ab073836": "2026-12-11",
+    "214bf1e1-be34-4cb0-be20-2fff2e2c9c35": "2026-12-12",
+    "3500c36e-531b-4b2e-bed8-3357fd6c86ae": "2026-12-12",
+    "1753e992-020d-4224-81ab-503bc5a72516": "2026-12-12"
   },
   "candidates": {
     "53225b": {
@@ -584,6 +588,24 @@
         "Clip: Jason Duval Video Clip",
         "An Extended Look (gameplay)",
         "Clip: Lucia Caminos Video Clip"
+      ]
+    },
+    {
+      "campaign": "tokyo_girl",
+      "date": "2026-12-12",
+      "hook": "She walked out already and he is still locking up",
+      "title": "Jason double-checked the door three times while Lucia was already in the car.\n Tokyo Girl — Passive Band\n#GTA6 #Jason #L",
+      "style": {
+        "hook_text": "none",
+        "subtitle_case": "sentence",
+        "subtitle_size": "large",
+        "words_per_caption": 8,
+        "framing": "blur_fill"
+      },
+      "visuals": [
+        "Clip: Lucia Caminos Video Clip",
+        "Clip: Jason Duval Video Clip",
+        "Trailer 2"
       ]
     }
   ]
