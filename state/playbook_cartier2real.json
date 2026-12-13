@@ -1,24 +1,24 @@
 {
-  "updated": "2026-12-10",
-  "summary": "Every clip clearing 1,300 views opens on a concrete, nameable premise within the first 2 seconds — a specific claim, a visible reaction, or a quotable line that works without any setup. The 15–22 second window dominates: the top two clips (1,664 and 1,521 views) are 23 and 16 seconds respectively, confirming shorter is structurally better. The #1 clip ('knockout reaction') wins because it stacks two simultaneous feeds — Cartier's face reacting AND the event he's reacting to — giving the viewer two things to track at once, which increases retention. Blur-fill framing is universal across the top tier: Cartier's face is large, well-lit, and center-frame within the first frame. Specific-situation titles ('turn the game off and find an IRL money glitch') continue to beat vague hype titles ('Got",
+  "updated": "2026-12-13",
+  "summary": "Every clip clearing 1,300 views opens on a concrete, nameable premise within the first 2 seconds — a specific claim, a visible reaction, or a quotable line that works without any setup. The #1 clip (11,735 views) is a street confrontation with an unexpected verbal punchline, confirming that IRL social tension resolved with a surprising or funny answer is the single highest-ceiling moment type in this campaign. The 15–22 second window remains the structural sweet spot; every clip above 1,300 views is 16–29 seconds, and the two 16-second clips both clear 1,300 views despite having no visual complexity. Blur-fill framing is universal in the top tier — Cartier's face is large, well-lit, and center within the first frame. Titles that lead with the specific situation or surprising detail ('Mixed",
   "moments_to_pick": [
+    "IRL street or social confrontation where someone challenges Cartier or the group and the resolution is a funny, unexpected, or one-liner answer — clip starts on the challenge, ends immediately after t",
     "Cartier reacts live to something happening on screen or offscreen — his face shifts visibly BEFORE he speaks; lead on the expression, end on the one-liner payoff",
-    "Cartier reframes a gaming term, street concept, or pop-culture reference into a specific real-life strategy — the analogy must be concrete (a named dollar amount, a timeframe, a named tactic), not vag",
-    "Cartier states a specific number, goal, or personal rule that would sound wild with zero context — the number must land in the first 3 seconds and be the reason the clip exists",
-    "Cartier catches himself mid-sentence, laughs, corrects the record out loud — clip starts on the correction, ends on the laugh, nothing before or after",
-    "Chat sends a message that earns a full beat of silence followed by a single-sentence Cartier response — the silence is mandatory, the one-liner is the punchline, clip ends immediately after",
-    "An IRL physical or social moment (unexpected encounter, offscreen event, something in the room) causes a visible posture or expression shift before any words — the event must be nameable in 4 words or"
+    "Cartier gets caught mid-claim (name mix-up, brag, personal detail) and plays along or doubles down instead of retreating — clip starts on the catch, ends on the recovery laugh",
+    "An unexpected flirt, compliment, or personal question from a stranger or chat causes a visible posture or expression shift in Cartier before he responds — the event must be nameable in 4 words or fewe",
+    "Chat sends one message that earns a full beat of silence followed by a single-sentence Cartier response — silence is mandatory, the one-liner is the punchline, clip ends immediately after",
+    "Cartier states a specific number, goal, brag, or personal rule that would sound wild with zero context — the specific detail must land in the first 3 seconds and be the reason the clip exists"
   ],
   "hook_examples": [
-    "He said the real cheat code was never in the game",
-    "Caught himself mid-sentence and had to stop talking completely",
-    "Chat asked one question and he went dead silent",
-    "Called it out in real time before anyone else saw it",
-    "Said he is done with the game — for real this time",
-    "The whole room went quiet after he said that"
+    "He asked if he wanted smoke and got the last answer he expected",
+    "Dude walked up and Cartier said one thing that stopped everything",
+    "He called her the wrong name and then just went with it",
+    "Chat asked one thing and he had to stop and think for a second",
+    "Somebody tried to test him and it did not go how they planned",
+    "He made a claim on stream and got caught immediately"
   ],
-  "title_formula": "Lead with the specific surprising detail — a direct quote fragment, a named situation, or a concrete absurd claim. Do NOT open with 'Cartier2Real' as word one; open with the what. Follow with Cartier's reaction or the consequence in 3–6 plain words. Close with exactly one emoji matching the tone (fu",
-  "caption_formula": "Line 1: One punchy sentence that restates the hook from the viewer's perspective — reframe it, do not copy the title word for word. Line 2: One sentence that teases what Cartier said or did next without fully spoiling the payoff — end on an open note, no period. Line 3: 'Catch Cartier2Real live on K",
+  "title_formula": "Lead with the specific surprising action or situation in plain words — a direct quote fragment, a named event, or a concrete absurd claim. Do NOT open with 'Cartier2Real' as word one; open with the WHAT (the confrontation, the catch, the brag). Follow with Cartier's reaction or the consequence in 3–",
+  "caption_formula": "Line 1: One punchy sentence that restates the hook from the viewer's perspective — reframe it, do not copy the title word for word. Line 2: One sentence that teases what Cartier said or did next without fully spoiling the payoff — end on an open note. Line 3: 'Catch Cartier2Real live on Kick: kick.c",
   "hashtags": [
     "#cartier2real",
     "#kick",
@@ -29,7 +29,7 @@
   ],
   "target_length": [
     15,
-    22
+    29
   ],
   "style": {
     "hook_text": "sentence",
@@ -40,12 +40,12 @@
   },
   "avoid": [
     "Any establishing shot, slow pan, or silent lead-in — cut to the spoken word or visible moment on frame one, zero exceptions",
-    "Clips over 22 seconds unless a physical or social arc is genuinely impossible to follow without the build — 34–41 second clips in this data consistently land 15–20% lower than 15–22 second clips",
-    "Vague titles with no concrete detail — 'Cartier reacts to something wild' names nothing; always lead with the specific claim, number, named situation, or direct quote fragment",
+    "Clips over 29 seconds unless a physical or social arc is genuinely impossible to follow without the build — the new data confirms 29 seconds is the extended ceiling, not 41",
+    "Vague titles with no concrete detail — 'Cartier reacts to something wild' names nothing; always lead with the specific action, named situation, or direct quote fragment",
     "Currency symbols anywhere in titles, captions, or on-screen text — spell out numbers in words or use K notation only",
     "Moments where Cartier or anyone on stream looks genuinely embarrassed against their will or is disrespected — only pick moments where he is clearly in on the joke or winning the exchange",
-    "Repeating the same emoji in both the hook bar text and the YouTube title — vary them so each line reads as a distinct beat"
+    "Opening the YouTube title with 'Cartier2Real' as the first word — the #1 clip leads with the action ('HE ASKED IF HE WANTED A PROBLEM') and outperforms every creator-name-first title in the set by 2x "
   ],
-  "experiment": "On one clip this cycle, try stacking two simultaneous visual tracks the way the #1 clip does — Cartier's reaction face in the top half of the frame and the event he is reacting to in the bottom half, both visible at once. The knockout clip at 1,664 views is the only clip in the data set using this s",
-  "our_results_note": "One own post at 65 views (2026-11-19). Visual template was correct — blur-fill framing, sentence-case hook bar, large upper-case subtitles at 3 words per caption. The gap versus the 1,200–1,664 view cluster is entirely explained by moment selection: the clipped moment had no specific number, no name"
+  "experiment": "On one clip this cycle, try using the ALL-CAPS hook bar style that the #1 clip uses (e.g. 'HE ASKED IF HE WANTED A PROBLEM 💀') instead of sentence-case — the #1 clip at 11,735 views is the only clip in the entire dataset using all-caps hook text, and it outperforms the next clip by more than 2x; tes",
+  "our_results_note": "One own post at 65 views (2026-11-19). Visual template was correct — blur-fill framing, sentence-case hook bar, large upper-case subtitles at 3 words per caption. The gap versus the 1,300–11,735 view cluster is entirely explained by moment selection: the clipped moment ('his type') had no confrontat"
 }

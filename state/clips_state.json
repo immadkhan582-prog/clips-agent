@@ -36,7 +36,8 @@
     "Jason packed for every road trip except this one / Jason packed for every road trip except this one / Jason packed for every road trip except this one",
     "Lucia never looks at Jason first. Not once. / Lucia never looks at Jason first. Not once. / Lucia never looks at Jason first. Not once.",
     "He took the day off work before the date dropped / He took the day off work before the date dropped / He took the day off work before the date dropped",
-    "She walked out already and he is still locking up / She walked out already and he is still locking up / She walked out already and he is still locking up"
+    "She walked out already and he is still locking up / She walked out already and he is still locking up / She walked out already and he is still locking up",
+    "Certified sunset chaser. No destination. / Certified sunset chaser. No destination. / Certified sunset chaser. No destination."
   ],
   "scout_seen": {
     "65724060-69de-4dc7-a523-4843b7358871": "2026-11-19",
@@ -142,7 +143,8 @@
     "229a8097-20f5-4cb6-9cc9-1441ab073836": "2026-12-11",
     "214bf1e1-be34-4cb0-be20-2fff2e2c9c35": "2026-12-12",
     "3500c36e-531b-4b2e-bed8-3357fd6c86ae": "2026-12-12",
-    "1753e992-020d-4224-81ab-503bc5a72516": "2026-12-12"
+    "1753e992-020d-4224-81ab-503bc5a72516": "2026-12-12",
+    "acaf5c9e-d6d9-412f-85de-9fd2593be893": "2026-12-13"
   },
   "candidates": {
     "53225b": {
@@ -606,6 +608,24 @@
         "Clip: Lucia Caminos Video Clip",
         "Clip: Jason Duval Video Clip",
         "Trailer 2"
+      ]
+    },
+    {
+      "campaign": "tokyo_girl",
+      "date": "2026-12-13",
+      "hook": "Certified sunset chaser. No destination.",
+      "title": "He has been driving for forty minutes and refuses to admit he is just looking at the sky. \n Tokyo Girl — Passive Band\n#G",
+      "style": {
+        "hook_text": "none",
+        "subtitle_case": "sentence",
+        "subtitle_size": "large",
+        "words_per_caption": 8,
+        "framing": "blur_fill"
+      },
+      "visuals": [
+        "Trailer 2",
+        "Launch Trailer",
+        "Clip: Jason Duval Video Clip"
       ]
     }
   ]
