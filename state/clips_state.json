@@ -38,7 +38,8 @@
     "He took the day off work before the date dropped / He took the day off work before the date dropped / He took the day off work before the date dropped",
     "She walked out already and he is still locking up / She walked out already and he is still locking up / She walked out already and he is still locking up",
     "Certified sunset chaser. No destination. / Certified sunset chaser. No destination. / Certified sunset chaser. No destination.",
-    "Lucia never panics. Jason always does. / Lucia never panics. Jason always does. / Lucia never panics. Jason always does."
+    "Lucia never panics. Jason always does. / Lucia never panics. Jason always does. / Lucia never panics. Jason always does.",
+    "Official launch day pre-planner / Official launch day pre-planner / Official launch day pre-planner"
   ],
   "scout_seen": {
     "65724060-69de-4dc7-a523-4843b7358871": "2026-11-19",
@@ -149,38 +150,13 @@
     "a653485c-cee6-491f-92ea-9dd089eb3de9": "2026-12-14",
     "88116496-6a84-41ca-ac61-57657176a849": "2026-12-14",
     "3df0428b-15bc-4044-98b7-5aabae483d74": "2026-12-14",
-    "63d6a48f-54de-4e75-84f9-eca6ef13023b": "2026-12-14"
+    "63d6a48f-54de-4e75-84f9-eca6ef13023b": "2026-12-14",
+    "d95a817d-c922-4d7f-a533-26f5ffb7c3ec": "2026-12-15",
+    "887f0602-3f2e-47c4-b555-e1027018c42c": "2026-12-15",
+    "2ee5b0a2-e10c-4c94-af25-44f3e90941c0": "2026-12-15",
+    "519ae3d1-8e01-4781-94e9-720838ab48ac": "2026-12-15"
   },
-  "candidates": {
-    "53225b": {
-      "slug": "tjr_kick_clips",
-      "config": {
-        "name": "TJR Kick Clips",
-        "enabled": true,
-        "kick_channel": "tjr",
-        "language": "en",
-        "needs_approval": false,
-        "rules": "Clip TJR's Kick stream VODs (kick.com/tjr) into 20–55 second vertical clips. Focus on hype trading moments, big wins/losses, viral reactions, and entertaining stream highlights. Avoid any misleading financial advice framing — do NOT present clips as investment tips. Add auto-generated subtitles. Keep energy high with snappy cuts. Must credit TJR and link to his Kick. Required hashtags: #TJR #Shorts. Do NOT clip anything that could be construed as guaranteed financial returns.",
-        "title_suffix": " #TJR #Shorts",
-        "description": "Clip from TJR's Kick stream: https://kick.com/tjr\n\n#TJR #Shorts",
-        "tags": [
-          "TJR",
-          "Shorts"
-        ],
-        "content_rewards_id": "a2730f07-3202-4e24-8b92-9d7a34e29383",
-        "platforms": [
-          "instagram",
-          "tiktok",
-          "youtube"
-        ],
-        "rate": 0.65,
-        "youtube_query": "TJR Kick Clips",
-        "notes": "Get paid to clip TJR's content. ➡️\n\nYoutube: https://www.youtube.com/@TJRTrades & https://www.youtube.com/@TRichesTrades\nKick: https://kick.com/tjr\nInstagram: https://www.instagram.com/tjr/?hl=en\nTiktok: https://www.tiktok.com/@tylerjrichez?_r=1&_t=ZP-9BsNXZqNVyo"
-      },
-      "token": "GkEtkx-E91Zy4STH",
-      "created": "2026-12-04"
-    }
-  },
+  "candidates": {},
   "pending": {},
   "last_used": {
     "cartier2real": "2026-11-30"
@@ -649,6 +625,24 @@
         "Clip: Lucia Caminos Video Clip",
         "Clip: Jason Duval Video Clip",
         "Trailer 2"
+      ]
+    },
+    {
+      "campaign": "tokyo_girl",
+      "date": "2026-12-15",
+      "hook": "Official launch day pre-planner",
+      "title": "He booked the day off six months early and memorised the start screen before it existed.\n Tokyo Girl — Passive Band\n#GTA",
+      "style": {
+        "hook_text": "none",
+        "subtitle_case": "sentence",
+        "subtitle_size": "large",
+        "words_per_caption": 8,
+        "framing": "blur_fill"
+      },
+      "visuals": [
+        "An Extended Look (gameplay)",
+        "Clip: Jason Duval Video Clip",
+        "Clip: Lucia Caminos Video Clip"
       ]
     }
   ]
