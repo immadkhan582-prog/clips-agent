@@ -39,7 +39,8 @@
     "She walked out already and he is still locking up / She walked out already and he is still locking up / She walked out already and he is still locking up",
     "Certified sunset chaser. No destination. / Certified sunset chaser. No destination. / Certified sunset chaser. No destination.",
     "Lucia never panics. Jason always does. / Lucia never panics. Jason always does. / Lucia never panics. Jason always does.",
-    "Official launch day pre-planner / Official launch day pre-planner / Official launch day pre-planner"
+    "Official launch day pre-planner / Official launch day pre-planner / Official launch day pre-planner",
+    "Official designated bag holder / Official designated bag holder / Official designated bag holder"
   ],
   "scout_seen": {
     "65724060-69de-4dc7-a523-4843b7358871": "2026-11-19",
@@ -102,7 +103,7 @@
     "23d30ca1-adc7-497c-b1c0-403bb80ed1a7": "2026-11-30",
     "ec9a0d02-4ff0-4d0d-a85f-9b5bcf699388": "2026-11-30",
     "8bcf5cc0-7876-41c5-9bdf-8d86b4792b4a": "2026-11-30",
-    "44ebdcd6-04d3-4f66-8026-5b31b390fd6b": "2026-12-01",
+    "44ebdcd6-04d3-4f66-8026-5b31b390fd6b": "2026-12-16",
     "73994536-d25c-4577-b351-ddfee2e18586": "2026-12-01",
     "0e995c79-ed2a-42dc-9fa2-a3046c98cd2e": "2026-12-01",
     "27181a8d-4df7-4d41-a4ec-1e98ac7efa39": "2026-12-01",
@@ -154,7 +155,8 @@
     "d95a817d-c922-4d7f-a533-26f5ffb7c3ec": "2026-12-15",
     "887f0602-3f2e-47c4-b555-e1027018c42c": "2026-12-15",
     "2ee5b0a2-e10c-4c94-af25-44f3e90941c0": "2026-12-15",
-    "519ae3d1-8e01-4781-94e9-720838ab48ac": "2026-12-15"
+    "519ae3d1-8e01-4781-94e9-720838ab48ac": "2026-12-15",
+    "c984f91a-b831-4be3-a2f6-fb50def82e1c": "2026-12-16"
   },
   "candidates": {},
   "pending": {},
@@ -643,6 +645,24 @@
         "An Extended Look (gameplay)",
         "Clip: Jason Duval Video Clip",
         "Clip: Lucia Caminos Video Clip"
+      ]
+    },
+    {
+      "campaign": "tokyo_girl",
+      "date": "2026-12-16",
+      "hook": "Official designated bag holder",
+      "title": "He agreed to carry one bag and somehow ended up with six \n Tokyo Girl — Passive Band\n#GTA6 #Jason #Lucia #GTA6Memes #Rel",
+      "style": {
+        "hook_text": "none",
+        "subtitle_case": "sentence",
+        "subtitle_size": "large",
+        "words_per_caption": 8,
+        "framing": "blur_fill"
+      },
+      "visuals": [
+        "Clip: Jason Duval Video Clip",
+        "Clip: Lucia Caminos Video Clip",
+        "An Extended Look (gameplay)"
       ]
     }
   ]
