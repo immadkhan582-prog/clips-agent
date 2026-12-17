@@ -40,7 +40,8 @@
     "Certified sunset chaser. No destination. / Certified sunset chaser. No destination. / Certified sunset chaser. No destination.",
     "Lucia never panics. Jason always does. / Lucia never panics. Jason always does. / Lucia never panics. Jason always does.",
     "Official launch day pre-planner / Official launch day pre-planner / Official launch day pre-planner",
-    "Official designated bag holder / Official designated bag holder / Official designated bag holder"
+    "Official designated bag holder / Official designated bag holder / Official designated bag holder",
+    "Certified no-destination night driver. / Certified no-destination night driver. / Certified no-destination night driver."
   ],
   "scout_seen": {
     "65724060-69de-4dc7-a523-4843b7358871": "2026-11-19",
@@ -53,7 +54,7 @@
     "e4a9465f-d415-4e30-bf53-e46014958bc6": "2026-11-19",
     "86842687-ba2b-4638-a024-995dcf3d25a3": "2026-12-04",
     "7e5c4c7a-1d93-49bb-8214-ca3a4ba60c62": "2026-12-04",
-    "7b094e71-4021-4c56-95ad-e1c0c3cd7f1a": "2026-11-19",
+    "7b094e71-4021-4c56-95ad-e1c0c3cd7f1a": "2026-12-17",
     "2eaa14fb-6927-4136-897e-b096e0d907d6": "2026-11-19",
     "c49840ae-ca22-4745-8a42-b675847e0355": "2026-11-19",
     "c7a8e7c2-6989-4361-914f-f9571578a9b9": "2026-11-19",
@@ -80,7 +81,7 @@
     "079cf4a5-9629-4a7a-b4e8-ca33d5b40258": "2026-11-22",
     "bb66f9eb-b90e-4dd0-8cee-9f3cd566c9a0": "2026-11-23",
     "485fd01a-6710-4cce-a0e7-723de8990827": "2026-12-08",
-    "f0828cdc-e8c0-4119-8dc5-3f35f02b8721": "2026-11-23",
+    "f0828cdc-e8c0-4119-8dc5-3f35f02b8721": "2026-12-17",
     "91c5082d-7c89-4359-8653-db87a4ca01d5": "2026-11-24",
     "c3e0abdc-c0d9-46bf-ad79-c6800cd7d4e3": "2026-11-24",
     "1391fb95-e8a3-4f0b-b146-d0d786e6aee0": "2026-11-25",
@@ -156,7 +157,9 @@
     "887f0602-3f2e-47c4-b555-e1027018c42c": "2026-12-15",
     "2ee5b0a2-e10c-4c94-af25-44f3e90941c0": "2026-12-15",
     "519ae3d1-8e01-4781-94e9-720838ab48ac": "2026-12-15",
-    "c984f91a-b831-4be3-a2f6-fb50def82e1c": "2026-12-16"
+    "c984f91a-b831-4be3-a2f6-fb50def82e1c": "2026-12-16",
+    "491167cf-de51-4f1a-aa8a-e2d5dd1b3dad": "2026-12-17",
+    "d19077f3-1249-4292-8cd8-efd0a01542bd": "2026-12-17"
   },
   "candidates": {},
   "pending": {},
@@ -663,6 +666,24 @@
         "Clip: Jason Duval Video Clip",
         "Clip: Lucia Caminos Video Clip",
         "An Extended Look (gameplay)"
+      ]
+    },
+    {
+      "campaign": "tokyo_girl",
+      "date": "2026-12-17",
+      "hook": "Certified no-destination night driver.",
+      "title": "Jason picked a direction and committed for no reason whatsoever. \n#GTA6 #GTA6Edit #ViceCity #Jason #GTA6Clips #GTAVI #Ro",
+      "style": {
+        "hook_text": "none",
+        "subtitle_case": "sentence",
+        "subtitle_size": "large",
+        "words_per_caption": 8,
+        "framing": "blur_fill"
+      },
+      "visuals": [
+        "Trailer 2",
+        "An Extended Look (gameplay)",
+        "Launch Trailer"
       ]
     }
   ]
