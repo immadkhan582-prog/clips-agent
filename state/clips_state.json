@@ -41,7 +41,8 @@
     "Lucia never panics. Jason always does. / Lucia never panics. Jason always does. / Lucia never panics. Jason always does.",
     "Official launch day pre-planner / Official launch day pre-planner / Official launch day pre-planner",
     "Official designated bag holder / Official designated bag holder / Official designated bag holder",
-    "Certified no-destination night driver. / Certified no-destination night driver. / Certified no-destination night driver."
+    "Certified no-destination night driver. / Certified no-destination night driver. / Certified no-destination night driver.",
+    "Rumor: Lucia never blinks first in any scene. / Rumor: Lucia never blinks first in any scene. / Rumor: Lucia never blinks first in any scene."
   ],
   "scout_seen": {
     "65724060-69de-4dc7-a523-4843b7358871": "2026-11-19",
@@ -109,11 +110,11 @@
     "0e995c79-ed2a-42dc-9fa2-a3046c98cd2e": "2026-12-01",
     "27181a8d-4df7-4d41-a4ec-1e98ac7efa39": "2026-12-01",
     "cc01471a-0dd5-471d-95b7-90955b037974": "2026-12-03",
-    "cd7530ed-5e39-4d58-b418-75a8206ba4ae": "2026-12-03",
+    "cd7530ed-5e39-4d58-b418-75a8206ba4ae": "2026-12-18",
     "7821f424-598e-434c-9f65-ea753a3dd4eb": "2026-12-03",
     "a616b884-3d98-45ba-9170-bb3010f32250": "2026-12-03",
     "1b047abd-7b04-42ba-abe0-fffbe3d5e156": "2026-12-03",
-    "570a4648-547f-4677-9991-c7a2a4084692": "2026-12-03",
+    "570a4648-547f-4677-9991-c7a2a4084692": "2026-12-18",
     "7bdb9bf1-9f74-4a55-a055-6bece03eadf5": "2026-12-04",
     "bd77fe6f-c132-42c8-bbf3-a6a1cda7e202": "2026-12-04",
     "a2730f07-3202-4e24-8b92-9d7a34e29383": "2026-12-04",
@@ -684,6 +685,24 @@
         "Trailer 2",
         "An Extended Look (gameplay)",
         "Launch Trailer"
+      ]
+    },
+    {
+      "campaign": "tokyo_girl",
+      "date": "2026-12-18",
+      "hook": "Rumor: Lucia never blinks first in any scene.",
+      "title": "She holds eye contact through every single frame and nobody is talking about it.\n Tokyo Girl — Passive Band\n#GTA6 #GTA6T",
+      "style": {
+        "hook_text": "none",
+        "subtitle_case": "sentence",
+        "subtitle_size": "large",
+        "words_per_caption": 8,
+        "framing": "blur_fill"
+      },
+      "visuals": [
+        "Clip: Lucia Caminos Video Clip",
+        "Trailer 1",
+        "Trailer 2"
       ]
     }
   ]
