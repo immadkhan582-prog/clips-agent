@@ -42,16 +42,17 @@
     "Official launch day pre-planner / Official launch day pre-planner / Official launch day pre-planner",
     "Official designated bag holder / Official designated bag holder / Official designated bag holder",
     "Certified no-destination night driver. / Certified no-destination night driver. / Certified no-destination night driver.",
-    "Rumor: Lucia never blinks first in any scene. / Rumor: Lucia never blinks first in any scene. / Rumor: Lucia never blinks first in any scene."
+    "Rumor: Lucia never blinks first in any scene. / Rumor: Lucia never blinks first in any scene. / Rumor: Lucia never blinks first in any scene.",
+    "Certified launch-day leave applicant (pending). / Certified launch-day leave applicant (pending). / Certified launch-day leave applicant (pending)."
   ],
   "scout_seen": {
     "65724060-69de-4dc7-a523-4843b7358871": "2026-11-19",
     "b8cf722b-8dd2-444b-b3cc-b1a7d23104ba": "2026-11-19",
-    "ab601e43-9404-4375-8e1e-2b49db1aef26": "2026-12-04",
+    "ab601e43-9404-4375-8e1e-2b49db1aef26": "2026-12-19",
     "b5ff48d7-ec63-443a-b767-3a430a6f71f4": "2026-11-19",
-    "188c3e39-7850-4896-94df-e7a5be0cfec3": "2026-12-04",
+    "188c3e39-7850-4896-94df-e7a5be0cfec3": "2026-12-19",
     "200ea21b-be80-4db8-b552-8e32b148604e": "2026-11-19",
-    "c0c37381-e244-4643-98bd-edbff4bc1465": "2026-12-04",
+    "c0c37381-e244-4643-98bd-edbff4bc1465": "2026-12-19",
     "e4a9465f-d415-4e30-bf53-e46014958bc6": "2026-11-19",
     "86842687-ba2b-4638-a024-995dcf3d25a3": "2026-12-04",
     "7e5c4c7a-1d93-49bb-8214-ca3a4ba60c62": "2026-12-04",
@@ -60,9 +61,9 @@
     "c49840ae-ca22-4745-8a42-b675847e0355": "2026-11-19",
     "c7a8e7c2-6989-4361-914f-f9571578a9b9": "2026-11-19",
     "5f6b6ac5-9878-4ad6-b90f-c2f2a3392e91": "2026-12-04",
-    "60e19a6d-066c-4090-8728-02eb6bd789ef": "2026-12-04",
+    "60e19a6d-066c-4090-8728-02eb6bd789ef": "2026-12-19",
     "783abdca-1e2f-489e-a8b4-1c802a571872": "2026-11-19",
-    "3d9ef19f-1256-47ca-b630-e33e2c923969": "2026-12-04",
+    "3d9ef19f-1256-47ca-b630-e33e2c923969": "2026-12-19",
     "e815a623-badd-4516-906c-b6cfce227ff9": "2026-11-19",
     "2ade1fa0-ef91-40c6-af02-6ec52d2f5685": "2026-11-19",
     "6fe4c1aa-c8ca-4836-836b-01ab2540b337": "2026-11-19",
@@ -160,7 +161,9 @@
     "519ae3d1-8e01-4781-94e9-720838ab48ac": "2026-12-15",
     "c984f91a-b831-4be3-a2f6-fb50def82e1c": "2026-12-16",
     "491167cf-de51-4f1a-aa8a-e2d5dd1b3dad": "2026-12-17",
-    "d19077f3-1249-4292-8cd8-efd0a01542bd": "2026-12-17"
+    "d19077f3-1249-4292-8cd8-efd0a01542bd": "2026-12-17",
+    "b312c9b6-1b9b-4036-a7f0-1d0fa5bbb77c": "2026-12-19",
+    "3f3e1a99-d5e0-4252-8605-719ef9f1ac6f": "2026-12-19"
   },
   "candidates": {},
   "pending": {},
@@ -703,6 +706,24 @@
         "Clip: Lucia Caminos Video Clip",
         "Trailer 1",
         "Trailer 2"
+      ]
+    },
+    {
+      "campaign": "tokyo_girl",
+      "date": "2026-12-19",
+      "hook": "Certified launch-day leave applicant (pending).",
+      "title": "He submitted the PTO request before the release date was even confirmed.\n Tokyo Girl — Passive Band\n#GTA6 #GTA6memes #GT",
+      "style": {
+        "hook_text": "none",
+        "subtitle_case": "sentence",
+        "subtitle_size": "large",
+        "words_per_caption": 8,
+        "framing": "blur_fill"
+      },
+      "visuals": [
+        "Clip: Jason Duval Video Clip",
+        "An Extended Look (gameplay)",
+        "Clip: Lucia Caminos Video Clip"
       ]
     }
   ]

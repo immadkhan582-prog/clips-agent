@@ -1,23 +1,23 @@
 {
-  "updated": "2026-12-16",
-  "summary": "Both campaign top performers (2.9M and 1.98M views) hold a single identical static text block across all three shots — the complete joke is readable within the first 2 seconds and never changes. The winning formula is a deadpan sentence-case label with 1–2 trailing emojis that reframes an accidental or mundane physical moment involving Jason or Lucia as a recognisable real-world couple behaviour, requiring zero GTA lore to land. Quiet, incidental Vice City domestic environments (bathroom, pool deck, motel exterior) outperform action-heavy footage because they let the static text carry all the comedic weight. Trending Shorts this cycle confirm that physics-absurdity hooks (bike glide, ragdoll, cops comparison) and intimate Jason/Lucia domestic framing continue pulling 7M–13M views, validati",
+  "updated": "2026-12-19",
+  "summary": "Both campaign top performers (2.9M and 1.98M views) hold a single identical static text block across all three shots — the full joke is readable within the first 2 seconds and never changes. The winning formula is a deadpan sentence-case label with 1–2 trailing emojis that reframes an accidental or mundane physical moment involving Jason or Lucia as a recognisable real-world couple or internet behaviour, requiring zero GTA lore to land. Quiet, incidental Vice City domestic environments (bathroom, pool deck, motel exterior) outperform action footage because they let the static text carry all comedic weight. Trending Shorts this cycle confirm that Jason/Lucia intimate framing, physics-absurdity moments, and GTA5-to-GTA6 nostalgia hooks are pulling 7M–18M views, validating domestic quietness ",
   "moments_to_pick": [
-    "Jason or Lucia caught mid-stumble, slow crawl, or unplanned ragdoll near a domestic object (chair, door, pool float, shower curtain) — text applies a single deadpan couple-behaviour label to the actio",
+    "Jason or Lucia caught mid-stumble, slow crawl, or unplanned ragdoll near a domestic object (chair, door, pool float, shower curtain) — text applies one deadpan couple-behaviour label to the action acr",
     "Lucia visibly ahead, faster, or more composed in any mundane Vice City setting while Jason is stationary, behind, or visually confused — the physical gap between them IS the joke, text just names it",
-    "Jason interacting with an ordinary object in a way physics makes absurd — text names the specific micro-action with granular mundane detail so the specificity itself is funny, e.g. 'spent 4 minutes op",
-    "An intimate Vice City domestic environment (bathroom, motel bedroom, pool deck, car interior, diner booth) used as backdrop — the quieter and more incidental the footage, the more the text punchline b",
+    "Jason interacting with an ordinary object in a way physics makes absurd — text names the specific micro-action with granular mundane detail so the specificity itself is funny, e.g. 'spent 4 minutes ne",
+    "An intimate Vice City domestic environment (bathroom, motel bedroom, pool deck, car interior, diner booth) as backdrop — the quieter and more incidental the footage, the more the text punchline breath",
     "A golden-hour or neon-lit Vice City exterior (beach, motel at dusk, neon street) where the text transplants a recognisable internet couple micro-behaviour directly onto Jason and Lucia with zero lore ",
     "Jason or Lucia interacting with water, furniture, or a vehicle in a way that produces a slow or stationary visual contradiction — text delivers a deadpan noun-phrase label with one emoji and nothing e"
   ],
   "hook_examples": [
-    "Lucia packed the car. Jason is still looking for the car. 😭",
-    "He made eye contact with the door and lost. 😭✌️",
-    "She said five minutes. He believed her for eleven years. 😭",
-    "Jason invented a new way to leave a room backwards. 😭",
-    "Lucia clocked the exit before Jason found the entrance. 😭✌️",
-    "He sat down to think about standing up. 😭"
+    "Lucia already knows the fastest way out of every room. 😭",
+    "He rehearsed leaving for 20 minutes and still tripped. 😭",
+    "She packed, locked up, and filed the taxes. He found a wall. 😭✌️",
+    "Jason discovered gravity again near the pool. 😭",
+    "She finished the job. He is still entering the building. 😭",
+    "He asked the door for permission first. 😭✌️"
   ],
-  "title_formula": "State the meme premise in 7–10 words exactly as someone would type it as a comment — sentence case (first word capitalised only), no 'POV:' or 'When' opener, no colon. One emotional emoji immediately after the final word. Close with #GTA6. Example: 'Jason found a new way to leave through the floor 😭",
+  "title_formula": "State the meme premise in 7–10 words exactly as someone would type it as a comment — sentence case (first word capitalised only), no 'POV:' or 'When' opener, no colon. One emotional emoji immediately after the final word. Close with #GTA6. Example: 'Lucia already knew the exit before Jason found the",
   "caption_formula": "One sentence (max 16 words) that restates the meme in different wording from the on-screen text — never copies the hook verbatim, adds one small emotional detail the text omitted. Hard line break. Then '🎵 Tokyo Girl — Passive Band' on its own line (mandatory song credit per campaign rules). Hard lin",
   "hashtags": [
     "#GTA6",
@@ -46,6 +46,6 @@
     "Action-heavy or high-intensity footage as the primary visual when text is the joke — intimate and incidental locations let the text breathe; both top campaign clips use slow or stationary footage",
     "Soft setups with no absurdist spike or visible contradiction — the viewer must feel the contrast between expectation and result within 2 seconds or scroll probability spikes immediately"
   ],
-  "experiment": "On exactly one clip this cycle, strip the hook down to a 3–5 word zero-verb noun-phrase label with no sentence structure at all — just a deadpan job title or certification applied to Jason with one emoji, e.g. 'Certified door confusion specialist 😭' — held static across all three shots over slow dom",
-  "our_results_note": "No posts on this account yet — all conclusions drawn from the two campaign competitor clips studied in detail (ranks 1 and 2: 2.9M and 1.98M Instagram views) and trending Shorts data this cycle. Strongest reinforcing signal: the 13.4M-view 'Funniest GTA 6 Moments' Short and the 7.8M-view 'Jason and "
+  "experiment": "On exactly one clip this cycle, make the text a hyper-specific fake certification or job title applied to Jason with zero verbs — e.g. 'Certified exit-locating apprentice (failed) 😭' — held static across all three shots over slow domestic footage. Test whether the noun-phrase format matches the sent",
+  "our_results_note": "No posts on this account yet — all conclusions drawn from the two campaign competitor clips studied in detail (ranks 1 and 2: 2.9M and 1.98M Instagram views) and trending Shorts data this cycle. Strongest reinforcing signal from trending: the 18M-view teacher snap clip and the 11M-view Lucia actress"
 }
