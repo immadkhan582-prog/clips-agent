@@ -43,7 +43,8 @@
     "Official designated bag holder / Official designated bag holder / Official designated bag holder",
     "Certified no-destination night driver. / Certified no-destination night driver. / Certified no-destination night driver.",
     "Rumor: Lucia never blinks first in any scene. / Rumor: Lucia never blinks first in any scene. / Rumor: Lucia never blinks first in any scene.",
-    "Certified launch-day leave applicant (pending). / Certified launch-day leave applicant (pending). / Certified launch-day leave applicant (pending)."
+    "Certified launch-day leave applicant (pending). / Certified launch-day leave applicant (pending). / Certified launch-day leave applicant (pending).",
+    "Provisional getaway driver (unverified). / Provisional getaway driver (unverified). / Provisional getaway driver (unverified)."
   ],
   "scout_seen": {
     "65724060-69de-4dc7-a523-4843b7358871": "2026-11-19",
@@ -71,7 +72,7 @@
     "c8248144-389f-411c-9940-5abbb0a5f2ce": "2026-11-19",
     "14d3e6c7-be7a-4650-b9fd-e35cb38a0ed2": "2026-11-19",
     "f0b0fbac-c754-45e5-96f6-aef8796dac91": "2026-11-19",
-    "acfaab94-d1ca-4ed0-9834-7d69b5a4cb4b": "2026-11-20",
+    "acfaab94-d1ca-4ed0-9834-7d69b5a4cb4b": "2026-12-20",
     "f7ac5280-4d8b-4f96-9c49-351a0c1f6477": "2026-11-20",
     "e9a910b6-2d87-41af-9438-6b568f3436c3": "2026-11-20",
     "705f6e21-38af-408c-9e55-c77e4611bf09": "2026-11-21",
@@ -80,7 +81,7 @@
     "5a0781f5-2721-43cb-bc76-72882dd9b0e9": "2026-11-22",
     "76893dce-b122-4a37-8042-c8d7229d086d": "2026-11-22",
     "207a3da1-3aae-4cfb-a263-c8503c687134": "2026-11-22",
-    "079cf4a5-9629-4a7a-b4e8-ca33d5b40258": "2026-11-22",
+    "079cf4a5-9629-4a7a-b4e8-ca33d5b40258": "2026-12-20",
     "bb66f9eb-b90e-4dd0-8cee-9f3cd566c9a0": "2026-11-23",
     "485fd01a-6710-4cce-a0e7-723de8990827": "2026-12-08",
     "f0828cdc-e8c0-4119-8dc5-3f35f02b8721": "2026-12-17",
@@ -163,7 +164,10 @@
     "491167cf-de51-4f1a-aa8a-e2d5dd1b3dad": "2026-12-17",
     "d19077f3-1249-4292-8cd8-efd0a01542bd": "2026-12-17",
     "b312c9b6-1b9b-4036-a7f0-1d0fa5bbb77c": "2026-12-19",
-    "3f3e1a99-d5e0-4252-8605-719ef9f1ac6f": "2026-12-19"
+    "3f3e1a99-d5e0-4252-8605-719ef9f1ac6f": "2026-12-19",
+    "2f60ac08-22f0-4143-ac1d-6c63083eb2d0": "2026-12-20",
+    "5f71b91c-d8fc-4044-b24e-f0278310731b": "2026-12-20",
+    "58c0235c-b238-4117-9ead-6b1a7b6bb6d8": "2026-12-20"
   },
   "candidates": {},
   "pending": {},
@@ -724,6 +728,24 @@
         "Clip: Jason Duval Video Clip",
         "An Extended Look (gameplay)",
         "Clip: Lucia Caminos Video Clip"
+      ]
+    },
+    {
+      "campaign": "tokyo_girl",
+      "date": "2026-12-20",
+      "hook": "Provisional getaway driver (unverified).",
+      "title": "Lucia filed the paperwork. Jason is still filling out the form. \n Tokyo Girl — Passive Band\n#GTA6 #Jason #Lucia #GTA6Mem",
+      "style": {
+        "hook_text": "none",
+        "subtitle_case": "sentence",
+        "subtitle_size": "large",
+        "words_per_caption": 8,
+        "framing": "blur_fill"
+      },
+      "visuals": [
+        "Clip: Lucia Caminos Video Clip",
+        "An Extended Look (gameplay)",
+        "Clip: Jason Duval Video Clip"
       ]
     }
   ]
