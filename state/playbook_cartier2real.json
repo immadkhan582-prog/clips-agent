@@ -1,24 +1,24 @@
 {
-  "updated": "2026-12-19",
-  "summary": "Every clip clearing 1,300 views opens on a concrete, nameable premise within the first 2 seconds — a specific challenge, claim, or visible reaction that works with zero setup. The runaway #1 clip (75,368 views) is a street confrontation where someone asks if Cartier wants a problem and gets an unexpected answer, confirming IRL social tension with a surprising verbal punchline is the highest-ceiling moment type in the campaign by a massive margin (75K vs 5K second place). The 15–29 second window remains the proven sweet spot — every clip above 1,300 views lands there, and nothing longer than 29 seconds appears in the top performers. Blur-fill framing with Cartier's face large and centered from frame one is universal across all top performers. Titles that lead with the WHAT — a direct fragme",
+  "updated": "2026-12-22",
+  "summary": "Every clip clearing 1,300 views opens on a concrete, nameable event within the first 2 seconds — a specific confrontation, verbal catch, or visible reaction that requires zero setup to understand. The #1 clip at 77,316 views is a street confrontation where an unexpected answer defuses a challenge, confirming IRL social tension with a surprising punchline is the highest-ceiling moment type in the campaign by an order of magnitude (77K vs 5K second-place). The 15–29 second window remains the proven sweet spot — every clip above 1,300 views lands there; nothing longer than 29 seconds appears in the top tier. Blur-fill framing with Cartier large and centered from frame one is universal across all top performers. Titles that lead with the WHAT — the specific action, situation, or surprising det",
   "moments_to_pick": [
     "IRL street or social confrontation where someone challenges, tests, or squares up to Cartier and the resolution is a funny, unexpected, or disarming one-liner — clip starts on the challenge, ends imme",
-    "Cartier reacts live to something happening on screen or off — his face shifts visibly BEFORE he speaks; lead on the expression change, end on the one-liner payoff; do not start before the expression s",
+    "Cartier reacts live to something happening on screen or in the environment — his face visibly shifts BEFORE he speaks; lead on the expression change, end on the one-liner payoff; never start before th",
     "Cartier gets caught mid-claim, mid-name, or mid-brag and plays along or doubles down instead of retreating — clip starts on the catch, ends on the recovery laugh; must be a moment he is clearly in on ",
     "An unexpected flirt, compliment, or personal question from a stranger or chat causes a visible posture or expression shift in Cartier before he responds — the triggering event must be nameable in four",
     "Chat sends one message that earns a full beat of silence followed by a single sharp Cartier response — the silence is mandatory, the one-liner is the punchline, clip ends immediately after the respons",
     "Cartier states a specific number, goal, brag, or personal rule that sounds wild with zero context — the specific detail must land in the first three seconds and be the sole reason the clip exists"
   ],
   "hook_examples": [
-    "Dude walked up and picked the wrong night",
-    "She said that and he had no response ready",
-    "He made that claim live and chat didn't let it go",
-    "Somebody on the street asked the one question he wasn't expecting",
-    "Chat caught him slipping and he had to own it",
-    "He said this out loud and everyone around him stopped"
+    "Dude walked up and chose the wrong person",
+    "She said that and he had no answer ready",
+    "Nobody expected him to come back with that",
+    "Chat clocked it before he could explain himself",
+    "Stranger on the street asked him the one thing he wasn't ready for",
+    "He doubled down and the whole block heard it"
   ],
-  "title_formula": "Open with the specific action, confrontation, or surprising detail in plain words — never open with 'Cartier2Real' as word one. Lead with the WHAT: a direct fragment of what happened, a named situation, or a concrete absurd claim (e.g. 'Dude stepped to him on the street and said the wrong thing'). F",
-  "caption_formula": "Line 1: One punchy sentence that restates the hook from the viewer's perspective — reframe it, do not copy the title word for word. Line 2: One sentence that teases what Cartier said or did next without fully spoiling the payoff — end on an open note. Line 3: 'Catch Cartier2Real live on Kick: kick.c",
+  "title_formula": "Lead with the WHAT — a direct plain-language fragment of the specific action, confrontation, or absurd claim; never open with 'Cartier2Real' as word one. Structure: [specific action or situation fragment] + [Cartier's reaction or the twist] + one emoji that matches the energy + #cartier2real. Exampl",
+  "caption_formula": "Line 1: One punchy sentence that restates the hook from the viewer's perspective — reframe the situation, do not copy the title word for word. Line 2: One sentence that teases what Cartier said or did next without fully spoiling the payoff — end on an open note that creates curiosity. Line 3: 'Catch",
   "hashtags": [
     "#cartier2real",
     "#kick",
@@ -39,13 +39,13 @@
     "framing": "blur_fill"
   },
   "avoid": [
-    "Any establishing shot, slow pan, or silent lead-in — cut to the spoken word or visible moment on frame one, zero exceptions",
-    "Clips over 29 seconds — nothing longer than 29 seconds appears in the top performers; trim aggressively to the core moment",
+    "Any establishing shot, slow pan, or silent lead-in before the moment — cut to the spoken word or visible reaction on frame one, zero exceptions",
+    "Clips over 29 seconds — nothing longer than 29 seconds appears in the top performers; trim aggressively to the core moment and punchline only",
     "Vague titles with no concrete detail — 'Cartier reacts to something wild' names nothing; always lead with the specific action, named situation, or direct quote fragment",
     "Currency symbols anywhere in titles, captions, or on-screen text — spell out amounts in words or use K notation only",
-    "Moments where Cartier or anyone on stream looks genuinely embarrassed against their will or is disrespected without recovery — only pick moments where he is clearly in on the joke or winning the excha",
-    "Opening the YouTube title with 'Cartier2Real' as the first word — the #1 clip at 75,368 views leads with the action and outperforms every creator-name-first title in the dataset by more than 10x"
+    "Moments where Cartier or anyone on stream looks genuinely embarrassed against their will or is disrespected without a clear recovery — only pick moments where he is clearly in on the joke or coming ou",
+    "Opening the YouTube title with 'Cartier2Real' as the first word — the #1 clip at 77,316 views leads with the action and outperforms every creator-name-first title in the dataset by more than 14x"
   ],
-  "experiment": "On one clip this cycle, open with a 1–2 second silent visual of the trigger moment — the person stepping up, the chat message on screen, or the stranger's face — before Cartier reacts, with NO hook text on screen yet. Drop the upper-case hook text only as Cartier's expression changes. The #1 clip th",
-  "our_results_note": "One own post at 65 views (2026-11-19). Visual template was correct — blur-fill framing, large upper-case subtitles at 3 words per caption matches the winning style exactly. The gap versus the 1,300–75,368 view cluster is entirely explained by moment selection: the clipped moment ('his type') had no "
+  "experiment": "On one clip this cycle where the confrontation or trigger moment is visual rather than verbal — someone stepping up, a stranger's expression, a chat message filling the screen — hold the hook text for 1.5 seconds while the visual plays silently, then slam the upper-case hook text on screen exactly a",
+  "our_results_note": "One own post at 65 views (2026-11-19). The visual template was correct — blur-fill framing, large upper-case subtitles at 3 words per caption exactly matches the winning style. The gap versus the 1,300–77,316 view cluster is entirely explained by moment selection: 'his type' is a soft opinion clip w"
 }
