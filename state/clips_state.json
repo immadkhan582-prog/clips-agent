@@ -45,7 +45,8 @@
     "Rumor: Lucia never blinks first in any scene. / Rumor: Lucia never blinks first in any scene. / Rumor: Lucia never blinks first in any scene.",
     "Certified launch-day leave applicant (pending). / Certified launch-day leave applicant (pending). / Certified launch-day leave applicant (pending).",
     "Provisional getaway driver (unverified). / Provisional getaway driver (unverified). / Provisional getaway driver (unverified).",
-    "Certified window-down night driver (no route). / Certified window-down night driver (no route). / Certified window-down night driver (no route)."
+    "Certified window-down night driver (no route). / Certified window-down night driver (no route). / Certified window-down night driver (no route).",
+    "Rumor: Lucia is always mid-move in every shot / Rumor: Lucia is always mid-move in every shot / Rumor: Lucia is always mid-move in every shot"
   ],
   "scout_seen": {
     "65724060-69de-4dc7-a523-4843b7358871": "2026-11-19",
@@ -773,6 +774,24 @@
         "Trailer 2",
         "An Extended Look (gameplay)",
         "Launch Trailer"
+      ]
+    },
+    {
+      "campaign": "tokyo_girl",
+      "date": "2026-12-23",
+      "hook": "Rumor: Lucia is always mid-move in every shot",
+      "title": "Every single Lucia shot she is already somewhere else entirely. \n Tokyo Girl — Passive Band #GTA6 #GTAVI #ViceCity",
+      "style": {
+        "hook_text": "none",
+        "subtitle_case": "sentence",
+        "subtitle_size": "large",
+        "words_per_caption": 8,
+        "framing": "blur_fill"
+      },
+      "visuals": [
+        "Trailer 1",
+        "Clip: Lucia Caminos Video Clip",
+        "Trailer 2"
       ]
     }
   ]
