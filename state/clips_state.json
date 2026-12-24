@@ -46,7 +46,8 @@
     "Certified launch-day leave applicant (pending). / Certified launch-day leave applicant (pending). / Certified launch-day leave applicant (pending).",
     "Provisional getaway driver (unverified). / Provisional getaway driver (unverified). / Provisional getaway driver (unverified).",
     "Certified window-down night driver (no route). / Certified window-down night driver (no route). / Certified window-down night driver (no route).",
-    "Rumor: Lucia is always mid-move in every shot / Rumor: Lucia is always mid-move in every shot / Rumor: Lucia is always mid-move in every shot"
+    "Rumor: Lucia is always mid-move in every shot / Rumor: Lucia is always mid-move in every shot / Rumor: Lucia is always mid-move in every shot",
+    "Certified pre-installed on the couch (launch day) / Certified pre-installed on the couch (launch day) / Certified pre-installed on the couch (launch day)"
   ],
   "scout_seen": {
     "65724060-69de-4dc7-a523-4843b7358871": "2026-11-19",
@@ -135,18 +136,18 @@
     "0d341d7d-e390-4807-9149-9b5294dff3e6": "2026-12-06",
     "60e6cbf1-73fb-4c96-b7f8-3b94d5806a31": "2026-12-08",
     "9518840f-dcd7-4103-8aac-c4796c9a2e4a": "2026-12-08",
-    "44d6e9e6-42b6-4ff3-b646-4e5a1395b601": "2026-12-08",
-    "488d8a64-6c64-446d-8038-b74001934705": "2026-12-08",
+    "44d6e9e6-42b6-4ff3-b646-4e5a1395b601": "2026-12-24",
+    "488d8a64-6c64-446d-8038-b74001934705": "2026-12-24",
     "e2b071b6-96a0-4fa8-8f9a-23df436d9016": "2026-12-08",
     "e5d61c7a-cac2-4b6f-8788-bba763181301": "2026-12-08",
     "c62ae0ca-97b7-4038-9c20-d0016add93cc": "2026-12-08",
-    "1ac16fd4-1149-4f53-8960-3c4d693e3221": "2026-12-08",
+    "1ac16fd4-1149-4f53-8960-3c4d693e3221": "2026-12-24",
     "704c3556-40f0-4e1f-b9f2-b03126082952": "2026-12-08",
     "9fda5bc0-df73-41e0-a6e6-b46ca36b4fcc": "2026-12-09",
     "d6a4a39c-9c71-4d07-9f06-1539d4cd542e": "2026-12-09",
     "bcd2f999-814a-4056-ae7e-c7c8012fab0b": "2026-12-09",
     "8be02baf-03f5-4063-a406-ca18ea3da2db": "2026-12-09",
-    "7610267f-aa08-45b4-9975-6acf0faeca1a": "2026-12-09",
+    "7610267f-aa08-45b4-9975-6acf0faeca1a": "2026-12-24",
     "adf47f35-32b1-4f0b-a858-6f7a32fac039": "2026-12-10",
     "fca02c06-f8ae-411b-90b3-62ef6d2a6c1b": "2026-12-10",
     "229a8097-20f5-4cb6-9cc9-1441ab073836": "2026-12-11",
@@ -177,7 +178,10 @@
     "0920f245-8601-407a-8531-c1ecd26233de": "2026-12-22",
     "8b5b59b6-2171-4353-a148-f8b52c4b0dba": "2026-12-22",
     "3e947a48-1ff4-42b3-a7e6-33539fa36c9b": "2026-12-22",
-    "c49962d2-7db7-4876-942e-3b6379224c2a": "2026-12-22"
+    "c49962d2-7db7-4876-942e-3b6379224c2a": "2026-12-22",
+    "a41d2260-f9c7-4af3-9c69-a6cc9b13ce91": "2026-12-24",
+    "5776f8a8-d3f0-4dc8-81cd-161b5eaf218d": "2026-12-24",
+    "c738ec68-3846-448c-8042-de5cae33cc4a": "2026-12-24"
   },
   "candidates": {},
   "pending": {},
@@ -792,6 +796,24 @@
         "Trailer 1",
         "Clip: Lucia Caminos Video Clip",
         "Trailer 2"
+      ]
+    },
+    {
+      "campaign": "tokyo_girl",
+      "date": "2026-12-24",
+      "hook": "Certified pre-installed on the couch (launch day)",
+      "title": "He requested the day off before the date was even real. The couch was already warm.\n Tokyo Girl — Passive Band #GTA6 #GT",
+      "style": {
+        "hook_text": "none",
+        "subtitle_case": "sentence",
+        "subtitle_size": "large",
+        "words_per_caption": 8,
+        "framing": "blur_fill"
+      },
+      "visuals": [
+        "Clip: Jason Duval Video Clip",
+        "An Extended Look (gameplay)",
+        "Clip: Lucia Caminos Video Clip"
       ]
     }
   ]
