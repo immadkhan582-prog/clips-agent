@@ -47,7 +47,8 @@
     "Provisional getaway driver (unverified). / Provisional getaway driver (unverified). / Provisional getaway driver (unverified).",
     "Certified window-down night driver (no route). / Certified window-down night driver (no route). / Certified window-down night driver (no route).",
     "Rumor: Lucia is always mid-move in every shot / Rumor: Lucia is always mid-move in every shot / Rumor: Lucia is always mid-move in every shot",
-    "Certified pre-installed on the couch (launch day) / Certified pre-installed on the couch (launch day) / Certified pre-installed on the couch (launch day)"
+    "Certified pre-installed on the couch (launch day) / Certified pre-installed on the couch (launch day) / Certified pre-installed on the couch (launch day)",
+    "Certified emotional support obstacle. No known cur / Certified emotional support obstacle. No known cur / Certified emotional support obstacle. No known cur"
   ],
   "scout_seen": {
     "65724060-69de-4dc7-a523-4843b7358871": "2026-11-19",
@@ -91,7 +92,7 @@
     "91c5082d-7c89-4359-8653-db87a4ca01d5": "2026-11-24",
     "c3e0abdc-c0d9-46bf-ad79-c6800cd7d4e3": "2026-11-24",
     "1391fb95-e8a3-4f0b-b146-d0d786e6aee0": "2026-11-25",
-    "ea416af3-f1aa-4b56-9c8b-f2a51e6d6df4": "2026-12-10",
+    "ea416af3-f1aa-4b56-9c8b-f2a51e6d6df4": "2026-12-25",
     "fe4d1c34-4ed5-4895-9995-0d63bb5cb5a8": "2026-11-25",
     "93b81d7f-211f-4961-95c7-93b2b78f087d": "2026-11-25",
     "098c2c7a-a338-4638-a53f-3de82008151c": "2026-11-26",
@@ -814,6 +815,24 @@
         "Clip: Jason Duval Video Clip",
         "An Extended Look (gameplay)",
         "Clip: Lucia Caminos Video Clip"
+      ]
+    },
+    {
+      "campaign": "tokyo_girl",
+      "date": "2026-12-25",
+      "hook": "Certified emotional support obstacle. No known cur",
+      "title": "He is not in the way on purpose. He is just always exactly there. \n#GTA6 #Jason #Lucia #GTA6Memes #RelationshipMemes #GT",
+      "style": {
+        "hook_text": "none",
+        "subtitle_case": "sentence",
+        "subtitle_size": "large",
+        "words_per_caption": 8,
+        "framing": "blur_fill"
+      },
+      "visuals": [
+        "Clip: Lucia Caminos Video Clip",
+        "Clip: Jason Duval Video Clip",
+        "An Extended Look (gameplay)"
       ]
     }
   ]

@@ -1,31 +1,31 @@
 {
-  "updated": "2026-12-22",
-  "summary": "Every clip clearing 1,300 views opens on a concrete, nameable event within the first 2 seconds — a specific confrontation, verbal catch, or visible reaction that requires zero setup to understand. The #1 clip at 77,316 views is a street confrontation where an unexpected answer defuses a challenge, confirming IRL social tension with a surprising punchline is the highest-ceiling moment type in the campaign by an order of magnitude (77K vs 5K second-place). The 15–29 second window remains the proven sweet spot — every clip above 1,300 views lands there; nothing longer than 29 seconds appears in the top tier. Blur-fill framing with Cartier large and centered from frame one is universal across all top performers. Titles that lead with the WHAT — the specific action, situation, or surprising det",
+  "updated": "2026-12-25",
+  "summary": "Every clip clearing 1,200 views in this cycle opens on a specific, nameable GTA 6 moment or IRL reaction within the first 2 seconds — no setup, no intro, straight to Cartier's face or the on-screen trigger. The top clip at 2,808 views uses a tension-and-reveal structure: a task with a consequence (remember the code or miss out) that keeps viewers watching to see the outcome. GTA 6 content dominates the trending cluster, with the highest-performing titles framing Cartier's reaction as the story rather than the game itself — his opinion, frustration, or surprise is the hook, the game is just the stage. Clips in the 15–21 second range outperform longer ones; the single clip at 37 seconds (1,282 views) succeeds only because the reveal is held until the very end. Blur-fill framing with Cartier ",
   "moments_to_pick": [
-    "IRL street or social confrontation where someone challenges, tests, or squares up to Cartier and the resolution is a funny, unexpected, or disarming one-liner — clip starts on the challenge, ends imme",
-    "Cartier reacts live to something happening on screen or in the environment — his face visibly shifts BEFORE he speaks; lead on the expression change, end on the one-liner payoff; never start before th",
-    "Cartier gets caught mid-claim, mid-name, or mid-brag and plays along or doubles down instead of retreating — clip starts on the catch, ends on the recovery laugh; must be a moment he is clearly in on ",
-    "An unexpected flirt, compliment, or personal question from a stranger or chat causes a visible posture or expression shift in Cartier before he responds — the triggering event must be nameable in four",
-    "Chat sends one message that earns a full beat of silence followed by a single sharp Cartier response — the silence is mandatory, the one-liner is the punchline, clip ends immediately after the respons",
-    "Cartier states a specific number, goal, brag, or personal rule that sounds wild with zero context — the specific detail must land in the first three seconds and be the sole reason the clip exists"
+    "Cartier reacts to a specific GTA 6 detail — a physics interaction, an animation, an unexpected mechanic — with a visible double-take or audible disbelief; clip starts on the reaction face, ends on the",
+    "Cartier notices something wildly over-engineered or absurdly realistic in GTA 6 (fridge physics, water detail, NPC behavior) and calls out that Rockstar got the wrong priorities — start on the moment ",
+    "A task or challenge in-game forces Cartier to remember, choose, or commit to something with a visible consequence — clip opens on the moment the pressure is established, ends the instant the outcome l",
+    "Cartier runs out of a resource mid-chaos (ammo, health, time) and improvises out loud — his exact words in that moment are the clip; start on the resource-running-out trigger, end on the improvised so",
+    "Chat sends a message that reframes what Cartier just said or did on stream — he reads it aloud, pauses, then responds with one sharp line; the pause is mandatory, the clip ends on his response",
+    "IRL moment during the stream — a person walks in, something happens off-camera, or Cartier breaks from the game to react to his real environment — start on the interruption, end on his verbal reaction"
   ],
   "hook_examples": [
-    "Dude walked up and chose the wrong person",
-    "She said that and he had no answer ready",
-    "Nobody expected him to come back with that",
-    "Chat clocked it before he could explain himself",
-    "Stranger on the street asked him the one thing he wasn't ready for",
-    "He doubled down and the whole block heard it"
+    "GTA 6 got the fridge looking better than the fights?",
+    "He had to remember the code or lose everything",
+    "Rockstar spent 13 years on THIS detail?",
+    "No ammo, cops closing in — what does he do?",
+    "Chat caught him slipping mid-game",
+    "He skipped every cutscene after waiting 13 years"
   ],
-  "title_formula": "Lead with the WHAT — a direct plain-language fragment of the specific action, confrontation, or absurd claim; never open with 'Cartier2Real' as word one. Structure: [specific action or situation fragment] + [Cartier's reaction or the twist] + one emoji that matches the energy + #cartier2real. Exampl",
-  "caption_formula": "Line 1: One punchy sentence that restates the hook from the viewer's perspective — reframe the situation, do not copy the title word for word. Line 2: One sentence that teases what Cartier said or did next without fully spoiling the payoff — end on an open note that creates curiosity. Line 3: 'Catch",
+  "title_formula": "Lead with the specific situation or absurd detail as a plain-language fragment — never open with 'Cartier2Real' as word one. Structure: [specific GTA 6 or IRL situation, 4–7 words] + [Cartier's reaction or the twist, 3–5 words] + one emoji matching the energy + #cartier2real. Example: 'GTA 6 made th",
+  "caption_formula": "Line 1: One sentence that names the specific situation from the viewer's angle — reframe the hook, do not copy the title word for word. Line 2: One sentence that teases Cartier's take or the outcome without fully spoiling it — end with an open question directed at the audience (e.g. 'Fair point or n",
   "hashtags": [
     "#cartier2real",
     "#kick",
+    "#shorts",
     "#kickclips",
     "#streamclips",
-    "#shorts",
-    "#irlstream"
+    "#gta6"
   ],
   "target_length": [
     15,
@@ -39,13 +39,13 @@
     "framing": "blur_fill"
   },
   "avoid": [
-    "Any establishing shot, slow pan, or silent lead-in before the moment — cut to the spoken word or visible reaction on frame one, zero exceptions",
-    "Clips over 29 seconds — nothing longer than 29 seconds appears in the top performers; trim aggressively to the core moment and punchline only",
-    "Vague titles with no concrete detail — 'Cartier reacts to something wild' names nothing; always lead with the specific action, named situation, or direct quote fragment",
+    "Any establishing shot, game footage, or silent lead-in before Cartier's face or voice — cut to the spoken word or visible reaction on frame one, zero exceptions",
+    "Clips over 29 seconds unless the reveal is structurally held until the final 3 seconds and the entire runtime earns it — trim to the core moment and punchline first, only extend if the tension-and-rev",
+    "Titles that name GTA 6 without naming what specifically happened — 'Cartier plays GTA 6' says nothing; always lead with the specific action, detail, or absurd contrast",
     "Currency symbols anywhere in titles, captions, or on-screen text — spell out amounts in words or use K notation only",
-    "Moments where Cartier or anyone on stream looks genuinely embarrassed against their will or is disrespected without a clear recovery — only pick moments where he is clearly in on the joke or coming ou",
-    "Opening the YouTube title with 'Cartier2Real' as the first word — the #1 clip at 77,316 views leads with the action and outperforms every creator-name-first title in the dataset by more than 14x"
+    "Moments where Cartier or anyone on stream appears genuinely disrespected or caught off guard in a negative way without a clear laugh or recovery — only pick moments where he is visibly in on it",
+    "Opening the YouTube title with 'Cartier2Real' as the first word — action-first titles structurally outperform creator-name-first titles across the entire dataset"
   ],
-  "experiment": "On one clip this cycle where the confrontation or trigger moment is visual rather than verbal — someone stepping up, a stranger's expression, a chat message filling the screen — hold the hook text for 1.5 seconds while the visual plays silently, then slam the upper-case hook text on screen exactly a",
-  "our_results_note": "One own post at 65 views (2026-11-19). The visual template was correct — blur-fill framing, large upper-case subtitles at 3 words per caption exactly matches the winning style. The gap versus the 1,300–77,316 view cluster is entirely explained by moment selection: 'his type' is a soft opinion clip w"
+  "experiment": "On one GTA 6 clip this cycle where the tension is visual — Cartier's face watching something unfold on screen before he speaks — hold the hook text off screen for the first 1.5 seconds so the expression does the work alone, then cut the upper-case hook text in hard on frame 1.5 exactly as he opens h",
+  "our_results_note": "One own post at 65 views (2026-11-19). Framing, subtitle size, case, and words-per-caption all match the winning style exactly — the gap is entirely moment selection. A soft opinion clip ('his type') has no concrete trigger, no tension, and no nameable event in the first 2 seconds. The GTA 6 cluster"
 }
