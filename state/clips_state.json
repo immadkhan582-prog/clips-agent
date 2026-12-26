@@ -48,7 +48,8 @@
     "Certified window-down night driver (no route). / Certified window-down night driver (no route). / Certified window-down night driver (no route).",
     "Rumor: Lucia is always mid-move in every shot / Rumor: Lucia is always mid-move in every shot / Rumor: Lucia is always mid-move in every shot",
     "Certified pre-installed on the couch (launch day) / Certified pre-installed on the couch (launch day) / Certified pre-installed on the couch (launch day)",
-    "Certified emotional support obstacle. No known cur / Certified emotional support obstacle. No known cur / Certified emotional support obstacle. No known cur"
+    "Certified emotional support obstacle. No known cur / Certified emotional support obstacle. No known cur / Certified emotional support obstacle. No known cur",
+    "Lucia drove the whole route. No stops. / Lucia drove the whole route. No stops. / Lucia drove the whole route. No stops."
   ],
   "scout_seen": {
     "65724060-69de-4dc7-a523-4843b7358871": "2026-11-19",
@@ -182,7 +183,8 @@
     "c49962d2-7db7-4876-942e-3b6379224c2a": "2026-12-22",
     "a41d2260-f9c7-4af3-9c69-a6cc9b13ce91": "2026-12-24",
     "5776f8a8-d3f0-4dc8-81cd-161b5eaf218d": "2026-12-24",
-    "c738ec68-3846-448c-8042-de5cae33cc4a": "2026-12-24"
+    "c738ec68-3846-448c-8042-de5cae33cc4a": "2026-12-24",
+    "c70a9675-d864-4e24-b7db-dcf3eab8b2b9": "2026-12-26"
   },
   "candidates": {},
   "pending": {},
@@ -833,6 +835,24 @@
         "Clip: Lucia Caminos Video Clip",
         "Clip: Jason Duval Video Clip",
         "An Extended Look (gameplay)"
+      ]
+    },
+    {
+      "campaign": "tokyo_girl",
+      "date": "2026-12-26",
+      "hook": "Lucia drove the whole route. No stops.",
+      "title": "She had the route memorised. Jason was still adjusting the seat.\n Tokyo Girl — Passive #GTA6 #GTA6Edit #Lucia #ViceCity ",
+      "style": {
+        "hook_text": "none",
+        "subtitle_case": "sentence",
+        "subtitle_size": "large",
+        "words_per_caption": 8,
+        "framing": "blur_fill"
+      },
+      "visuals": [
+        "Clip: Lucia Caminos Video Clip",
+        "Launch Trailer",
+        "Clip: Jason Duval Video Clip"
       ]
     }
   ]
