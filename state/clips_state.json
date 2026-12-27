@@ -49,7 +49,8 @@
     "Rumor: Lucia is always mid-move in every shot / Rumor: Lucia is always mid-move in every shot / Rumor: Lucia is always mid-move in every shot",
     "Certified pre-installed on the couch (launch day) / Certified pre-installed on the couch (launch day) / Certified pre-installed on the couch (launch day)",
     "Certified emotional support obstacle. No known cur / Certified emotional support obstacle. No known cur / Certified emotional support obstacle. No known cur",
-    "Lucia drove the whole route. No stops. / Lucia drove the whole route. No stops. / Lucia drove the whole route. No stops."
+    "Lucia drove the whole route. No stops. / Lucia drove the whole route. No stops. / Lucia drove the whole route. No stops.",
+    "Rumor: Jason reacts second in every shot. / Rumor: Jason reacts second in every shot. / Rumor: Jason reacts second in every shot."
   ],
   "scout_seen": {
     "65724060-69de-4dc7-a523-4843b7358871": "2026-11-19",
@@ -153,7 +154,7 @@
     "adf47f35-32b1-4f0b-a858-6f7a32fac039": "2026-12-10",
     "fca02c06-f8ae-411b-90b3-62ef6d2a6c1b": "2026-12-10",
     "229a8097-20f5-4cb6-9cc9-1441ab073836": "2026-12-11",
-    "214bf1e1-be34-4cb0-be20-2fff2e2c9c35": "2026-12-12",
+    "214bf1e1-be34-4cb0-be20-2fff2e2c9c35": "2026-12-27",
     "3500c36e-531b-4b2e-bed8-3357fd6c86ae": "2026-12-12",
     "1753e992-020d-4224-81ab-503bc5a72516": "2026-12-12",
     "acaf5c9e-d6d9-412f-85de-9fd2593be893": "2026-12-13",
@@ -184,7 +185,10 @@
     "a41d2260-f9c7-4af3-9c69-a6cc9b13ce91": "2026-12-24",
     "5776f8a8-d3f0-4dc8-81cd-161b5eaf218d": "2026-12-24",
     "c738ec68-3846-448c-8042-de5cae33cc4a": "2026-12-24",
-    "c70a9675-d864-4e24-b7db-dcf3eab8b2b9": "2026-12-26"
+    "c70a9675-d864-4e24-b7db-dcf3eab8b2b9": "2026-12-26",
+    "50ac0f1f-bac3-49af-a710-787f857f093b": "2026-12-27",
+    "de90f251-a49f-420d-af26-1da73ba09e8f": "2026-12-27",
+    "d286059b-767b-4b53-a807-8a965c3b6fca": "2026-12-27"
   },
   "candidates": {},
   "pending": {},
@@ -852,6 +856,24 @@
       "visuals": [
         "Clip: Lucia Caminos Video Clip",
         "Launch Trailer",
+        "Clip: Jason Duval Video Clip"
+      ]
+    },
+    {
+      "campaign": "tokyo_girl",
+      "date": "2026-12-27",
+      "hook": "Rumor: Jason reacts second in every shot.",
+      "title": "Every single cut, Lucia is already mid-decision while Jason is still registering the room. \n Tokyo Girl — Passive #GTA6 ",
+      "style": {
+        "hook_text": "none",
+        "subtitle_case": "sentence",
+        "subtitle_size": "large",
+        "words_per_caption": 8,
+        "framing": "blur_fill"
+      },
+      "visuals": [
+        "Trailer 1",
+        "Trailer 2",
         "Clip: Jason Duval Video Clip"
       ]
     }
