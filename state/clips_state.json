@@ -51,7 +51,8 @@
     "Certified emotional support obstacle. No known cur / Certified emotional support obstacle. No known cur / Certified emotional support obstacle. No known cur",
     "Lucia drove the whole route. No stops. / Lucia drove the whole route. No stops. / Lucia drove the whole route. No stops.",
     "Rumor: Jason reacts second in every shot. / Rumor: Jason reacts second in every shot. / Rumor: Jason reacts second in every shot.",
-    "Jason running Step 1 of 3 of the launch day prep r / Jason running Step 1 of 3 of the launch day prep r / Jason running Step 1 of 3 of the launch day prep r"
+    "Jason running Step 1 of 3 of the launch day prep r / Jason running Step 1 of 3 of the launch day prep r / Jason running Step 1 of 3 of the launch day prep r",
+    "Jason running Step 1 of 3: find the towel / Jason running Step 1 of 3: find the towel / Jason running Step 1 of 3: find the towel"
   ],
   "scout_seen": {
     "65724060-69de-4dc7-a523-4843b7358871": "2026-11-19",
@@ -138,7 +139,7 @@
     "da1b48e8-d67c-43ad-8518-93ac6fa936f4": "2026-12-06",
     "f54dd017-cca5-4bf9-abc3-6b69545f814b": "2026-12-06",
     "0d341d7d-e390-4807-9149-9b5294dff3e6": "2026-12-06",
-    "60e6cbf1-73fb-4c96-b7f8-3b94d5806a31": "2026-12-08",
+    "60e6cbf1-73fb-4c96-b7f8-3b94d5806a31": "2026-12-29",
     "9518840f-dcd7-4103-8aac-c4796c9a2e4a": "2026-12-08",
     "44d6e9e6-42b6-4ff3-b646-4e5a1395b601": "2026-12-24",
     "488d8a64-6c64-446d-8038-b74001934705": "2026-12-24",
@@ -193,7 +194,10 @@
     "5e1554aa-c435-4ae9-8430-7f251f60bc13": "2026-12-28",
     "edf90ec0-6bcc-41ba-b97a-3d61fd421467": "2026-12-28",
     "736e22e1-bc63-4ff7-b6d2-679db5414744": "2026-12-28",
-    "9e1b1db7-348a-4818-897e-3baf9590a71e": "2026-12-28"
+    "9e1b1db7-348a-4818-897e-3baf9590a71e": "2026-12-28",
+    "18a8213e-7e3f-4d13-a532-2cead64c2ebd": "2026-12-29",
+    "fd5fd555-1ad9-4f4a-a21e-2b267c1be5ae": "2026-12-29",
+    "d9aa9f9e-79d7-4e0a-81bd-57179f58c79a": "2026-12-29"
   },
   "candidates": {
     "50ba8a": {
@@ -927,6 +931,24 @@
         "Clip: Jason Duval Video Clip",
         "An Extended Look (gameplay)",
         "Trailer 2"
+      ]
+    },
+    {
+      "campaign": "tokyo_girl",
+      "date": "2026-12-29",
+      "hook": "Jason running Step 1 of 3: find the towel",
+      "title": "Lucia finished her whole morning routine while he is still on Step 1. Step 2 has never been reached. #GTA6 #JasonAndLuci",
+      "style": {
+        "hook_text": "none",
+        "subtitle_case": "sentence",
+        "subtitle_size": "large",
+        "words_per_caption": 8,
+        "framing": "blur_fill"
+      },
+      "visuals": [
+        "Clip: Jason Duval Video Clip",
+        "Trailer 2",
+        "Clip: Lucia Caminos Video Clip"
       ]
     }
   ]
