@@ -52,7 +52,8 @@
     "Lucia drove the whole route. No stops. / Lucia drove the whole route. No stops. / Lucia drove the whole route. No stops.",
     "Rumor: Jason reacts second in every shot. / Rumor: Jason reacts second in every shot. / Rumor: Jason reacts second in every shot.",
     "Jason running Step 1 of 3 of the launch day prep r / Jason running Step 1 of 3 of the launch day prep r / Jason running Step 1 of 3 of the launch day prep r",
-    "Jason running Step 1 of 3: find the towel / Jason running Step 1 of 3: find the towel / Jason running Step 1 of 3: find the towel"
+    "Jason running Step 1 of 3: find the towel / Jason running Step 1 of 3: find the towel / Jason running Step 1 of 3: find the towel",
+    "Jason running the Step 1 of 3 beach exit method / Jason running the Step 1 of 3 beach exit method / Jason running the Step 1 of 3 beach exit method"
   ],
   "scout_seen": {
     "65724060-69de-4dc7-a523-4843b7358871": "2026-11-19",
@@ -166,7 +167,7 @@
     "63d6a48f-54de-4e75-84f9-eca6ef13023b": "2026-12-14",
     "d95a817d-c922-4d7f-a533-26f5ffb7c3ec": "2026-12-15",
     "887f0602-3f2e-47c4-b555-e1027018c42c": "2026-12-15",
-    "2ee5b0a2-e10c-4c94-af25-44f3e90941c0": "2026-12-15",
+    "2ee5b0a2-e10c-4c94-af25-44f3e90941c0": "2026-12-30",
     "519ae3d1-8e01-4781-94e9-720838ab48ac": "2026-12-15",
     "c984f91a-b831-4be3-a2f6-fb50def82e1c": "2026-12-16",
     "491167cf-de51-4f1a-aa8a-e2d5dd1b3dad": "2026-12-17",
@@ -948,6 +949,24 @@
       "visuals": [
         "Clip: Jason Duval Video Clip",
         "Trailer 2",
+        "Clip: Lucia Caminos Video Clip"
+      ]
+    },
+    {
+      "campaign": "tokyo_girl",
+      "date": "2026-12-30",
+      "hook": "Jason running the Step 1 of 3 beach exit method",
+      "title": "He has been on Step 1 for four minutes. Lucia already pulled the car round. #GTA6 #GTA6Jason #GTA6Lucia #ViceCity #GTA6T",
+      "style": {
+        "hook_text": "none",
+        "subtitle_case": "sentence",
+        "subtitle_size": "large",
+        "words_per_caption": 8,
+        "framing": "blur_fill"
+      },
+      "visuals": [
+        "Trailer 2",
+        "Clip: Jason Duval Video Clip",
         "Clip: Lucia Caminos Video Clip"
       ]
     }
