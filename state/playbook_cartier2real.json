@@ -1,24 +1,24 @@
 {
-  "updated": "2026-12-28",
-  "summary": "Every clip clearing 1,000 views opens on a specific, nameable moment — a GTA 6 detail Cartier calls out by name, or an IRL reaction with a visible face before a word is spoken. The top clip at 2,219 views uses blur-fill framing, Cartier's face centered and large, and a reaction-first structure where his expression sells the hook before the caption confirms it. The age-guess clip at 1,282 views holds its reveal until the final seconds — the only reason a 37-second clip survives. IRL moments and GTA 6 'wrong priorities' takes outperform straight gameplay clips; Cartier's opinion or surprise is always the story, the game or situation is just the stage. Clips under 25 seconds dominate; every underperformer either has a slow lead-in, names GTA 6 without naming what specifically happened, or bur",
+  "updated": "2026-12-31",
+  "summary": "The campaign has very low view counts across all clips (top is 5 views), so no statistically meaningful pattern separates winners from losers yet — but structural signals from our own 65-view post and the previous playbook remain the strongest available data. The clips that at least registered views (5, 4, 2) all lead with a specific, nameable event stated in the title and visible in the thumbnail within the first frame — a helicopter, a renamed car, a price reaction. The 0-view clips have titles that withhold the event entirely ('he's still alive', 'he thought she was PART of the art') and rely on emoji alone to sell curiosity, with no concrete noun in the hook. IRL and GTA 6 clips are neck-and-neck at this sample size, but the helicopter clip beating everything suggests surprise-conseque",
   "moments_to_pick": [
-    "Cartier notices a GTA 6 detail that is absurdly over-engineered for what it is — a minor object, background animation, or NPC behavior — and names exactly what it is while his face shows disbelief; cl",
-    "Cartier gives a hot take on GTA 6's development choices — what Rockstar prioritized versus what players actually wanted — and delivers it in one or two punchy sentences; start on the sentence, not the",
-    "An IRL moment interrupts or bleeds into the stream — someone walks in, something happens off-camera, or Cartier reacts to his real environment — clip opens on the interruption trigger, ends on his ver",
-    "Cartier guesses something wrong about another person on stream — age, name, a fact — the reveal lands on camera and his reaction is visible; hold the reveal for the final 3 seconds",
-    "Chat sends a message that reframes what Cartier just did and he reads it aloud, pauses visibly, then fires back with one sharp line; the pause must be on screen, clip ends immediately after his respon",
-    "Cartier commits to an in-game action with a consequence he did not expect — the unexpected outcome lands within 10 seconds of the commitment; clip opens on the commitment moment, ends the instant the "
+    "Cartier discovers or obtains something in-game he clearly did not expect — a vehicle, item, or mechanic — and his face or voice reacts before he has time to compose himself; clip opens on the discover",
+    "Cartier puts a personal spin on something in his real environment — renames it, reframes it, or makes a split-second decision about it — and the result is visible or audible on camera within 5 seconds",
+    "Cartier reacts to a price, a number, or a quantity in an IRL setting and his vocal reaction is the hook — the number must be stated clearly in the first 3 seconds, no buildup allowed",
+    "An IRL location or situation produces a moment of genuine surprise or absurd contrast — Cartier's body language or expression sells it before he speaks; open on the environmental trigger, not on him w",
+    "Chat interaction where Cartier reads a message aloud, visibly pauses or laughs, then responds in one sharp line — the pause must be on screen, clip ends immediately after the response lands",
+    "Cartier makes a confident call about something — a game mechanic, a price, a person — and is immediately proven wrong on camera; clip opens on the confident claim, ends on the visible consequence"
   ],
   "hook_examples": [
-    "Rockstar spent 13 years on THIS?",
-    "He called that completely wrong live on camera",
-    "GTA 6 got the wrong things perfect",
-    "The detail nobody asked for — but it's there",
-    "He refused to play until one thing changes",
-    "That reaction said everything without a word"
+    "Wait — how did he get that?",
+    "He named it after himself immediately",
+    "Nobody told him that cost THAT much",
+    "Cartier found it before anyone else did",
+    "That was not supposed to happen live",
+    "He made the call and regretted it instantly"
   ],
-  "title_formula": "Lead with the specific situation or absurd detail as a plain-language fragment — never open with 'Cartier2Real' as word one. Structure: [specific GTA 6 detail or IRL situation, 4–7 words] + [Cartier's reaction or the twist, 3–5 words] + one emoji matching the energy + #cartier2real. Example: 'GTA 6 ",
-  "caption_formula": "Line 1: One sentence naming the specific situation from the viewer's angle — reframe the hook, do not copy the title word for word. Line 2: One sentence teasing Cartier's take or the outcome without fully spoiling it, ending with an open question directed at the audience. Example: 'Rockstar put insa",
+  "title_formula": "Lead with the specific event or absurd detail as a plain-language fragment — 4 to 7 words — never open with 'Cartier2Real' as word one and never open with a pronoun alone. Follow with Cartier's reaction or the twist in 3 to 5 words. Close with one emoji matching the energy and #cartier2real. Example",
+  "caption_formula": "Line 1: One sentence naming the situation from the viewer's angle, reframing the title without copying it word for word — lead with the context, not Cartier's name. Line 2: One open question directed at the audience that teases Cartier's take or the outcome without fully spoiling it — end on the que",
   "hashtags": [
     "#cartier2real",
     "#kick",
@@ -39,13 +39,13 @@
     "framing": "blur_fill"
   },
   "avoid": [
-    "Any establishing shot, game footage, or silent lead-in before Cartier's face or voice — cut to the spoken word or visible reaction on frame one, zero exceptions",
-    "Clips over 29 seconds unless the reveal is structurally held until the final 3 seconds and every second before it earns its place — trim to the core moment and punchline first",
-    "Titles that name GTA 6 without naming what specifically happened — 'Cartier plays GTA 6' says nothing; always lead with the specific action, detail, or absurd contrast",
-    "Opening the YouTube title with 'Cartier2Real' as the first two words — action-first or situation-first titles outperform creator-name-first titles across the entire dataset",
-    "Currency symbols anywhere in titles, captions, or on-screen text — spell out amounts in words or use K notation only",
-    "Soft opinion moments with no concrete trigger and no nameable event in the first 2 seconds — our own 65-view post proves this kills performance regardless of correct style settings"
+    "Titles that open with a pronoun and no noun — 'he thought she was PART of the art' registered 0 views because the viewer cannot picture what happened; always name the object, place, or situation",
+    "Hook text overlaid directly on Cartier's face — the top thumbnail shows split framing that partially obscures his expression; keep hook text above the eyeline so the reaction is fully readable",
+    "Any clip that opens on ambient footage, an establishing shot, or silent environment before Cartier's voice or face — cut to the moment on frame one, zero exceptions",
+    "Clips over 29 seconds unless a structural reveal is held until the final 3 seconds and every second before it earns its place — this campaign's sample shows shorter clips collecting all available view",
+    "Currency symbols anywhere in titles, captions, or on-screen text — spell out amounts in words or use K notation only (50K, 70K)",
+    "Soft observation or commentary clips with no concrete trigger and no nameable event in the first 2 seconds — the 65-view own post and all 0-view trending clips share this flaw regardless of correct st"
   ],
-  "experiment": "On one IRL clip this cycle, place the hook text at the very top of the frame instead of the center — above Cartier's head rather than overlaid on his face — so his full expression is unobstructed for the first 2 seconds while the text still loads context immediately. Test whether removing the text-o",
-  "our_results_note": "One own post at 65 views (2026-11-19). Style settings — blur_fill, upper captions, large size, 3 words per caption — exactly match the winning cluster. The gap is entirely moment selection: a soft opinion clip with no concrete trigger, no nameable event, and no visible consequence in the first 2 sec"
+  "experiment": "On one clip this cycle, place the hook text in a solid-color pill or bar at the very top of the frame — above Cartier's head, not overlaid on his face or body — so his full expression is unobstructed for the entire first 2 seconds while the text still loads context immediately. The CART-AIR thumbnai",
+  "our_results_note": "One own post at 65 views (2026-11-19): style settings match the winning cluster exactly — blur_fill, upper captions, large size, 3 words per caption — but the moment was a soft opinion clip with no concrete trigger and no visible consequence in the first 2 seconds. The view gap versus the previous p"
 }

@@ -53,7 +53,8 @@
     "Rumor: Jason reacts second in every shot. / Rumor: Jason reacts second in every shot. / Rumor: Jason reacts second in every shot.",
     "Jason running Step 1 of 3 of the launch day prep r / Jason running Step 1 of 3 of the launch day prep r / Jason running Step 1 of 3 of the launch day prep r",
     "Jason running Step 1 of 3: find the towel / Jason running Step 1 of 3: find the towel / Jason running Step 1 of 3: find the towel",
-    "Jason running the Step 1 of 3 beach exit method / Jason running the Step 1 of 3 beach exit method / Jason running the Step 1 of 3 beach exit method"
+    "Jason running the Step 1 of 3 beach exit method / Jason running the Step 1 of 3 beach exit method / Jason running the Step 1 of 3 beach exit method",
+    "Theory: Jason is on Step 1 of 3 in every shot / Theory: Jason is on Step 1 of 3 in every shot / Theory: Jason is on Step 1 of 3 in every shot"
   ],
   "scout_seen": {
     "65724060-69de-4dc7-a523-4843b7358871": "2026-11-19",
@@ -116,7 +117,7 @@
     "23d30ca1-adc7-497c-b1c0-403bb80ed1a7": "2026-11-30",
     "ec9a0d02-4ff0-4d0d-a85f-9b5bcf699388": "2026-11-30",
     "8bcf5cc0-7876-41c5-9bdf-8d86b4792b4a": "2026-11-30",
-    "44ebdcd6-04d3-4f66-8026-5b31b390fd6b": "2026-12-16",
+    "44ebdcd6-04d3-4f66-8026-5b31b390fd6b": "2026-12-31",
     "73994536-d25c-4577-b351-ddfee2e18586": "2026-12-01",
     "0e995c79-ed2a-42dc-9fa2-a3046c98cd2e": "2026-12-01",
     "27181a8d-4df7-4d41-a4ec-1e98ac7efa39": "2026-12-01",
@@ -198,7 +199,10 @@
     "9e1b1db7-348a-4818-897e-3baf9590a71e": "2026-12-28",
     "18a8213e-7e3f-4d13-a532-2cead64c2ebd": "2026-12-29",
     "fd5fd555-1ad9-4f4a-a21e-2b267c1be5ae": "2026-12-29",
-    "d9aa9f9e-79d7-4e0a-81bd-57179f58c79a": "2026-12-29"
+    "d9aa9f9e-79d7-4e0a-81bd-57179f58c79a": "2026-12-29",
+    "778eff52-25a2-4ff2-a8d1-bb396ab645c9": "2026-12-31",
+    "f460c271-fa15-4af4-8de3-4b13c448747d": "2026-12-31",
+    "eaa90991-b29d-4713-9985-92e2f5b72912": "2026-12-31"
   },
   "candidates": {
     "50ba8a": {
@@ -968,6 +972,24 @@
         "Trailer 2",
         "Clip: Jason Duval Video Clip",
         "Clip: Lucia Caminos Video Clip"
+      ]
+    },
+    {
+      "campaign": "tokyo_girl",
+      "date": "2026-12-31",
+      "hook": "Theory: Jason is on Step 1 of 3 in every shot",
+      "title": "Lucia is on Step 3. Jason found a new doorway to stand near for Step 1.\nTokyo Girl by @passiveband #GTA6 #GTAVI #ViceCit",
+      "style": {
+        "hook_text": "none",
+        "subtitle_case": "sentence",
+        "subtitle_size": "large",
+        "words_per_caption": 8,
+        "framing": "blur_fill"
+      },
+      "visuals": [
+        "Clip: Lucia Caminos Video Clip",
+        "Clip: Jason Duval Video Clip",
+        "Trailer 2"
       ]
     }
   ]
